@@ -23,7 +23,7 @@ def proportion_ci(successes, n, z=1.96):
 
 def two_sided_p(z):
     """Two-sided p-value for a z-score, rounded to 4 decimals. Works for negative z too."""
-    return round(1 - NormalDist().cdf(z), 4)
+    return round(2 * (1 - NormalDist().cdf(abs(z))), 4)
 
 
 def bonferroni(p_values):
