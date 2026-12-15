@@ -1,6 +1,10 @@
 # Bugs Fixed in `stats_utils.py`
 
-<!-- Task 4: Document all 6 bugs fixed (not yet implemented) -->
-
 | # | Function | What goes wrong | Cause in the code | Fix | How I found it |
 |---|---|---|---|---|---|
+| 1 | `pct_change` | Returns `20.0` for `(200, 250)` instead of `25.0`, and `-25.0` for `(250, 200)` instead of `-20.0`. | Divided `(new - old)` by `new` instead of `old`. | Changed `/ new` to `/ old` in `return round((new - old) / old * 100, 1)`. | Starter test `test_pct_change_uses_old_value` failed with `assert 20.0 == 25.0`. |
+| 2 | `sample_std` | Returns `2.0` instead of `2.138` for `[2, 4, 4, 4, 5, 5, 7, 9]`. | Divided sum of squared deviations by `len(values)` (population formula) instead of `len(values) - 1`. | Changed `/ len(values)` to `/ (len(values) - 1)`. | `test_sample_std_divides_by_n_minus_1` failed (`2.0 != 2.138`) when cross-checked against sample SD (`ddof=1`). |
+| 3 | `proportion_ci` | Returns `(0.0397, 0.0403)` instead of `(0.0289, 0.0511)` for `(48, 1200)`. | Divided `math.sqrt(p * (1 - p))` by `n` outside the square root instead of inside. | Changed `se = math.sqrt(p * (1 - p)) / n` to `se = math.sqrt(p * (1 - p) / n)`. | `test_proportion_ci_uses_sqrt_n` failed showing an impossibly narrow interval `(0.0397, 0.0403)`. |
+| 4 | `two_sided_p` | Returns `0.025` for `z = 1.96` instead of `0.05`, and returns `> 0.5` for negative `z`. | Computed one-sided upper tail `1 - NormalDist().cdf(z)` without doubling or taking `abs(z)`. | Changed to `round(2 * (1 - NormalDist().cdf(abs(z))), 4)`. | `test_two_sided_p_positive_negative_and_zero` failed on `1.96` returning `0.025` instead of `0.05`. |
+| 5 | `bonferroni` | Shrinks p-values (e.g., `[0.0001, 0.1343, 0.0384]` became `[0.0, 0.0448, 0.0128]`). | Divided each p-value by `k` instead of multiplying by `k` and capping at `1.0`. | Changed `round(p / k, 4)` to `round(min(1.0, p * k), 4)`. | `test_bonferroni_multiplies_and_caps` failed with `[0.0, 0.0448, 0.0128]`. |
+| 6 | `mape` | Raises `ZeroDivisionError: division by zero` when `actual` contains `0`. | Divided `abs(a - f) / abs(a)` for every pair without skipping `a == 0`. | Added `if a != 0` filter in the list comprehension. | `test_mape_skips_zero_actuals` raised `ZeroDivisionError` on `[100, 0, 200]`. |
