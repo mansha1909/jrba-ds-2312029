@@ -59,6 +59,7 @@ def test_mape_skips_zero_actuals():
     assert stats_utils.mape([100, 0, 200], [90, 5, 230]) == 12.5
 
 
+# AI-assisted (Gemini), checked by me
 def test_clean_orders_rules_and_input_unchanged(tmp_path):
     csv_file = tmp_path / "mini_orders.csv"
     csv_file.write_text(

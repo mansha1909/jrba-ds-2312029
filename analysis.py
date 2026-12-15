@@ -27,6 +27,7 @@ def _parse_mixed_dates(series):
     return parsed
 
 
+# AI-assisted (Gemini), checked by me
 def clean_orders(raw):
     """Return a cleaned copy of the raw orders DataFrame by applying rules R1–R8 in order."""
     orig_cols = list(raw.columns)

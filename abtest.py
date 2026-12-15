@@ -46,6 +46,7 @@ def srm_check(n_a, n_b):
     return round(float(p_val), 4)
 
 
+# AI-assisted (Gemini), checked by me
 def proportion_test(conv_a, n_a, conv_b, n_b):
     """Run a two-sided pooled z-test and unpooled 95% CI for conversion difference (B - A)."""
     if n_a <= 0 or n_b <= 0:

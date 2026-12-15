@@ -76,6 +76,7 @@ def mape(actual, predicted):
     return round(float(np.mean(np.abs((act[nonzero] - pred[nonzero]) / act[nonzero])) * 100), 1)
 
 
+# AI-assisted (Gemini), checked by me
 def what_if(results, week_no, festival, ad_spend_k, discount_pct):
     """Forecast one week and return (mean, obs_ci_lower, obs_ci_upper) rounded to whole numbers."""
     row = pd.DataFrame(
