@@ -34,3 +34,7 @@ def test_forecast_split():
 
 def test_pct_change_negative_direction():
     assert stats_utils.pct_change(250, 200) == -20.0
+
+
+def test_sample_std_divides_by_n_minus_1():
+    assert stats_utils.sample_std([2, 4, 4, 4, 5, 5, 7, 9]) == 2.138
