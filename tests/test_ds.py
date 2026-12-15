@@ -30,3 +30,7 @@ def test_forecast_split():
 
 
 # ---- my own tests below ----
+
+
+def test_pct_change_negative_direction():
+    assert stats_utils.pct_change(250, 200) == -20.0
