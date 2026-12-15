@@ -1,0 +1,1213 @@
+order_id,order_date,customer_id,state,zone,category,quantity,unit_price,payment,courier,delivered_late,returned
+NH25001,2025-01-01,C1051,Telangana,Other South,Towel,2,250,COD,Vel Couriers,No,No
+NH25002,2025-01-01,C1033,Tamil Nadu,Tamil Nadu,Saree,1,1840,UPI,Vel Couriers,No,No
+NH25003,2025-01-01,C1411,Tamil Nadu,Tamil Nadu,Saree,1,2380,UPI,SwiftShip,No,No
+NH25004,2025-01-01,C1031,Maharashtra,Rest of India,Bedsheet,1,1370,UPI,SwiftShip,No,No
+NH25005,2025-01-01,C1009,Delhi,Rest of India,Saree,3,"Rs 3,490",UPI,SwiftShip,No,No
+NH25006,2025-01-02,C1228,Telangana,Other South,Dhoti,1,710,COD,Vel Couriers,yes,Yes
+NH25007,2025-01-02,C1047,Andhra Pradesh,Other South,Bedsheet,1,770,COD,Vel Couriers,No,Yes
+NH25008,2025-01-02,C1455,Tamil Nadu,Tamil Nadu,Dhoti,2,800,UPI,Vel Couriers,No,No
+NH25009,2025-01-03,C1536,Karnataka,Other South,Saree,1,2380,UPI,Vel Couriers,No,No
+NH25010,2025-01-03,C1038,Tamil Nadu,Tamil Nadu,Towel,5,250,UPI,Vel Couriers,Yes,No
+NH25011,2025-01-03,C1043,Tamil Nadu,Tamil Nadu,Dhoti,1,760,UPI,SwiftShip,No,No
+NH25012,2025-01-04,C1008,Tamil Nadu,Tamil Nadu,Dhoti,3,520,UPI,SwiftShip,No,Yes
+NH25013,2025-01-04,C1468,Karnataka,Other South,Saree,1,3550,UPI,Vel Couriers,No,No
+NH25014,2025-01-04,C1326,Kerala,Other South,Saree,1,1350,UPI,SwiftShip,No,No
+NH25015,2025-01-04,C1373,West Bengal,Rest of India,Saree,1,3400,UPI,Vel Couriers,Yes,No
+NH25016,2025-01-05,C1156,Telangana,Other South,Bedsheet,3,690,COD,Vel Couriers,No,No
+NH25017,2025-01-05,C1159,Tamil Nadu,Tamil Nadu,Saree,1,2160,UPI,Vel Couriers,No,No
+NH25018,2025-01-05,C1087,Karnataka,Other South,Towel,3,180,COD,SwiftShip,No,No
+NH25019,2025-01-05,C1285,Gujarat,Rest of India,Dhoti,1,610,Card,SwiftShip,No,No
+NH25020,2025-01-05,C1338,Tamil Nadu,Tamil Nadu,Towel,3,350,UPI,Vel Couriers,No,No
+NH25021,2025-01-05,C1398,Telangana,Other South,Saree,2,1500,upi,Vel Couriers,No,No
+NH25022,2025-01-06,C1295,Telangana,Other South,Saree,3,2770,COD,Vel Couriers,No,No
+NH25023,2025-01-06,C1488,Tamil Nadu,Tamil Nadu,Dhoti,1,870,UPI,SwiftShip,No,No
+NH25024,2025-01-06,C1098,Delhi,Rest of India,bedsheet,3,1080,UPI,SwiftShip,Yes,No
+NH25025,2025-01-07,C1212,Karnataka,Other South,Bedsheet,1,1390,UPI,Vel Couriers,No,No
+NH25026,2025-01-07,C1182,Uttar Pradesh,Rest of India,Dhoti,2,780,COD,SwiftShip,Yes,No
+NH25027,2025-01-07,C1193,Tamil Nadu,Tamil Nadu,Saree,1,1380,Card,Vel Couriers,Yes,No
+NH25028,2025-01-07,C1318,Tamil Nadu,Tamil Nadu,Saree,1,3200,UPI,Vel Couriers,No,No
+NH25029,2025-01-07,C1211,Tamil Nadu,Tamil Nadu,Saree,2,2220,UPI,Vel Couriers,No,No
+NH25030,2025-01-08,C1139,West Bengal,Rest of India,saree,1,4160,UPI,SwiftShip,No,No
+NH25031,2025-01-08,C1372,Andhra Pradesh,Other South,Towel,,220,COD,SwiftShip,No,No
+NH25032,2025-01-08,C1156,Telangana,Other South,Saree,1,2390,UPI,Vel Couriers,No,No
+NH25033,2025-01-08,C1434,Uttar Pradesh,Rest of India,Bedsheet,2,850,COD,SwiftShip,Yes,No
+NH25034,2025-01-08,C1180,Telangana,Other South,Bedsheet,2,700,Card,Vel Couriers,No,No
+NH25035,2025-01-08,C1230,Tamil Nadu,Tamil Nadu,Saree,1,2210,COD,Vel Couriers,no,No
+NH25036,2025-01-09,C1118,Tamil Nadu,Tamil Nadu,Dhoti,2,860,Card,SwiftShip,No,Yes
+NH25037,2025-01-09,C1118,Tamil Nadu,Tamil Nadu,Bedsheet,1,1330,UPI,Vel Couriers,No,No
+NH25038,2025-01-09,C1237,Andhra Pradesh,Other South,Dhoti,2,620,UPI,Vel Couriers,No,No
+NH25039,2025-01-09,C1050,Kerala,Other South,Saree,1,4190,UPI,SwiftShip,Yes,No
+NH25040,2025-01-09,C1458,Karnataka,Other South,Dhoti,3,590,COD,SwiftShip,No,No
+NH25041,2025-01-10,C1175,Tamil Nadu,Tamil Nadu,Dhoti,1,580,COD,Vel Couriers,No,No
+NH25042,2025-01-10,C1137,Tamil Nadu,Tamil Nadu,Saree,1,2240,UPI,Vel Couriers,No,No
+NH25043,2025-01-10,C1230,Tamil Nadu,Tamil Nadu,Saree,1,3860,UPI,Vel Couriers,No,No
+NH25044,2025-01-10,C1179,Maharashtra,Rest of India,Dhoti,2,760,UPI,SwiftShip,No,No
+NH25045,2025-01-11,C1106,Telangana,Other South,Towel,2,280,UPI,Vel Couriers,No,No
+NH25046,2025-01-11,C1260,Maharashtra,Rest of India,Saree,2,1750,COD,Vel Couriers,No,No
+NH25047,2025-01-11,C1072,Tamil Nadu,Tamil Nadu,Dhoti,3,590,UPI,Vel Couriers,No,No
+NH25048,2025-01-11,C1524,Kerala,Other South,Bedsheet,1,630,COD,SwiftShip,Yes,No
+NH25049,2025-01-11,C1493,Andhra Pradesh,Other South,Saree,1,2980, UPI ,SwiftShip,No,No
+NH25050,11-01-2025,C1176,Gujarat,Rest of India,Saree,1,2230,COD,SwiftShip,No,No
+NH25051,2025-01-11,C1447,Tamil Nadu,Tamil Nadu,Dhoti,1,890,UPI,Vel Couriers,Yes,No
+NH25052,2025-01-11,C1331,Kerala,Other South,Saree,2,1250,Card,SwiftShip,No,No
+NH25053,2025-01-12,C1529,Gujarat,Rest of India,Saree,1,2060,COD,Vel Couriers,No,No
+NH25054,2025-01-12,C1283,Tamil Nadu,Tamil Nadu,Dhoti,1,830,COD,Vel Couriers,No,No
+NH25055,2025-01-12,C1141,Tamil Nadu,Tamil Nadu,Bedsheet,1,1030,UPI,Vel Couriers,No,No
+NH25056,2025-01-12,C1468,Karnataka,Other South,Towel,4,180,Card,SwiftShip,No,No
+NH25057,2025-01-13,C1156,Telangana,Other South,Bedsheet,1,1180,UPI,SwiftShip,No,No
+NH25058,2025-01-14,C1465,Tamil Nadu,Tamil Nadu,Saree,1,3870,Card,SwiftShip,No,No
+NH25059,2025-01-14,C1100,Tamil Nadu,Tamil Nadu,Saree,1,2800,COD,Vel Couriers,No,Yes
+NH25060,2025-01-14,C1346,Karnataka,Other South,Towel,2,290,UPI,Vel Couriers,No,No
+NH25061,2025-01-15,C1062,Tamil Nadu,Tamil Nadu,Bedsheet,1,1280,Card,Vel Couriers,No,No
+NH25062,2025-01-15,C1357,Maharashtra,Rest of India,Saree,1,2760,UPI,SwiftShip,No,No
+NH25063,2025-01-15,C1166,Telangana,Other South,Saree,3,2950,UPI,Vel Couriers,No,Yes
+NH25064,2025-01-15,C1250,Gujarat,Rest of India,Bedsheet,2,Rs 1080,COD,SwiftShip,No,No
+NH25065,2025-01-15,C1539,Tamil Nadu,Tamil Nadu,Saree,1,3250,COD,Vel Couriers,No,No
+NH25066,2025-01-15,C1201,Tamil Nadu,Tamil Nadu,Saree,1,1480,Card,Vel Couriers,No,No
+NH25067,2025-01-16,C1021,Tamil Nadu,Tamil Nadu, Saree ,1,2260,COD,Vel Couriers,No,No
+NH25068,2025-01-16,C1529,Gujarat,Rest of India,Saree,2,1900,UPI,SwiftShip,No,No
+NH25069,2025-01-16,C1357,Maharashtra,Rest of India,Saree,1,2780,Card,SwiftShip,No,No
+NH25070,2025-01-16,C1434,Uttar Pradesh,Rest of India,Bedsheet,1,910,UPI,SwiftShip,No,No
+NH25071,2025-01-16,C1483,Tamil Nadu,Tamil Nadu,Saree,1,1260,Card,Vel Couriers,No,No
+NH25072,2025-01-17,C1524,Kerala,Other South,Dhoti,1,510,UPI,SwiftShip,No,No
+NH25073,2025-01-17,C1253,West Bengal,Rest of India,Saree,3,"Rs 2,830",COD,SwiftShip,No,Yes
+NH25074,2025-01-17,C1363,West Bengal,Rest of India,Dhoti,2,670,UPI,SwiftShip,No,No
+NH25075,2025-01-17,C1256,Tamil Nadu,Tamil Nadu,Towel,6,210,COD,SwiftShip,No,No
+NH25076,2025-01-17,C1287,Tamil Nadu,Tamil Nadu,Saree,1,2230,UPI,Vel Couriers,No,No
+NH25077,2025-01-18,C1171,Gujarat,Rest of India,Saree,1,3630,UPI,SwiftShip,Yes,No
+NH25078,2025-01-18,C1261,Kerala,Other South,Bedsheet,1,850,UPI,Vel Couriers,Yes,No
+NH25079,2025-01-18,C1218,Tamil Nadu,Tamil Nadu,Bedsheet,1,1200,UPI,Vel Couriers,No,No
+NH25080,2025-01-19,C1279,Maharashtra,Rest of India,Saree,1,2950,COD,SwiftShip,Yes,No
+NH25081,2025-01-19,C1376,Karnataka,Other South,Towel,4,250,COD,Vel Couriers,No,No
+NH25082,2025-01-19,C1156,Telangana,Other South,Saree,3,2760,COD,Vel Couriers,No,No
+NH25083,20-01-2025,C1183,Uttar Pradesh,Rest of India,Dhoti,1,500,UPI,SwiftShip,Yes,No
+NH25084,2025-01-20,C1139,West Bengal,Rest of India,Towel,3,170,UPI,SwiftShip,Yes,No
+NH25085,2025-01-20,C1349,Gujarat,Rest of India,Saree,3,2920,UPI,SwiftShip,No,No
+NH25086,2025-01-20,C1103,Tamil Nadu,Tamil Nadu,Saree,3,2600,upi,Vel Couriers,No,No
+NH25087,2025-01-20,C1428,Karnataka,Other South,Dhoti,1,590,COD,SwiftShip,No,No
+NH25088,2025-01-21,C1468,Karnataka,Other South,Towel,5,180,UPI,SwiftShip,No,No
+NH25089,2025-01-21,C1135,Delhi,Rest of India,Bedsheet,1,1030,COD,Vel Couriers,Yes,No
+NH25090,2025-01-22,C1152,Kerala,Other South,Saree,3,2960,COD,Vel Couriers,Yes,No
+NH25091,2025-01-22,C1090,West Bengal,Rest of India,Saree,2,3600,UPI,SwiftShip,No,No
+NH25092,2025-01-22,C1491,Andhra Pradesh,Other South,Saree,3,2690,Card,Vel Couriers,No,No
+NH25093,2025-01-22,C1190,Tamil Nadu,Tamil Nadu,Saree,1,2200,COD,Vel Couriers,No,No
+NH25094,2025-01-22,C1058,Tamil Nadu,Tamil Nadu,Bedsheet,1,Rs 950,UPI,Vel Couriers,No,No
+NH25095,2025-01-23,C1310,Tamil Nadu,Tamil Nadu,Saree,1,1300,Card,Vel Couriers,No,No
+NH25096,2025-01-24,C1180,Telangana,Other South,Bedsheet,3,1340,COD,SwiftShip,No,No
+NH25097,2025-01-24,C1474,Andhra Pradesh,Other South,Saree,2,1600,Card,Vel Couriers,No,No
+NH25098,2025-01-24,C1379,Telangana,Other South,Dhoti,1,700,UPI,Vel Couriers,No,No
+NH25099,2025-01-24,C1078,Tamil Nadu,Tamil Nadu,Saree,1,2750,UPI,Vel Couriers,No,No
+NH25100,2025-01-24,C1446,Tamil Nadu,Tamil Nadu,Saree,3,2880,UPI,Vel Couriers,No,No
+NH25101,2025-01-24,C1532,Tamil Nadu,Tamil Nadu,Towel,3,300,COD,Vel Couriers,No,No
+NH25102,2025-01-25,C1479,Tamil Nadu,Tamil Nadu,Bedsheet,1,980,COD,Vel Couriers,No,Yes
+NH25103,2025-01-25,C1043,Tamil Nadu,Tamil Nadu,Towel,4,210,UPI,Vel Couriers,No,No
+NH25104,2025-01-25,C1156,Telangana,Other South,dhoti,1,820, UPI ,SwiftShip,No,No
+NH25105,2025-01-25,C1336,Tamil Nadu,Tamil Nadu,Dhoti,1,590,UPI,Vel Couriers,No,No
+NH25106,2025-01-26,C1073,Gujarat,Rest of India,Saree,1,2700,UPI,SwiftShip,No,No
+NH25107,2025-01-26,C1077,Tamil Nadu,Tamil Nadu,Dhoti,3,540,COD,SwiftShip,No,No
+NH25108,2025-01-27,C1073,Gujarat,Rest of India,Saree,2,3440,Card,SwiftShip,No,No
+NH25109,2025-01-27,C1033,Tamil Nadu,Tamil Nadu,Dhoti,1,680,COD,Vel Couriers,No,No
+NH25110,2025-01-27,C1402,Tamil Nadu,Tamil Nadu,Saree,1,3640,Card,SwiftShip,No,No
+NH25111,2025-01-27,C1212,Karnataka,Other South,Towel,6,280,UPI,Vel Couriers,No,No
+NH25112,2025-01-28,C1391,Tamil Nadu,Tamil Nadu,Saree,2,2450,UPI,Vel Couriers,No,No
+NH25113,2025-01-28,C1205,Gujarat,Rest of India,Bedsheet,1,960,UPI,SwiftShip,No,No
+NH25114,2025-01-28,C1390,Andhra Pradesh,Other South,Saree,1,4420,COD,Vel Couriers,No,No
+NH25115,2025-01-28,C1361,Delhi,Rest of India,Bedsheet,1,1010,Card,SwiftShip,Yes,No
+NH25116,2025-01-29,C1412,Tamil Nadu,Tamil Nadu,Dhoti,1,590,Card,Vel Couriers,No,No
+NH25117,29-01-2025,C1308,Tamil Nadu,Tamil Nadu,Bedsheet,1,660,UPI,SwiftShip,No,No
+NH25118,2025-01-30,C1038,Tamil Nadu,Tamil Nadu,Saree,1,1840,UPI,Vel Couriers,No,No
+NH25119,2025-01-30,C1039,Tamil Nadu,Tamil Nadu,Saree,3,4350,COD,Vel Couriers,No,No
+NH25120,2025-01-30,C1430,Tamil Nadu,Tamil Nadu,Saree,2,1360,COD,Vel Couriers,No,No
+NH25121,2025-01-30,C1524,Kerala,Other South,Dhoti,1,580,UPI,SwiftShip,No,No
+NH25122,2025-01-30,C1295,Telangana,Other South,Saree,1,1260,COD,SwiftShip,No,No
+NH25123,2025-01-30,C1026,Telangana,Other South,Towel,5,180,Card,Vel Couriers,Yes,No
+NH25124,2025-01-30,C1030,Tamil Nadu,Tamil Nadu,Bedsheet,1,750,UPI,Vel Couriers,No,No
+NH25125,2025-01-30,C1535,Delhi,Rest of India,Bedsheet,1,890,COD,Vel Couriers,No,No
+NH25126,2025-01-31,C1379,Telangana,Other South,Saree,2,3050,Card,SwiftShip,No,No
+NH25127,2025-01-31,C1098,Delhi,Rest of India,Dhoti,1,830,COD,Vel Couriers,Yes,Yes
+NH25128,2025-01-31,C1201,Tamil Nadu,Tamil Nadu,Dhoti,1,600,UPI,Vel Couriers,No,No
+NH25129,2025-01-31,C1468,Karnataka,Other South,Dhoti,1,570,COD,Vel Couriers,No,No
+NH25130,2025-02-01,C1043,Tamil Nadu,Tamil Nadu,Dhoti,3,Rs 870,Card,Vel Couriers,No,No
+NH25131,2025-02-01,C1430,Tamil Nadu,Tamil Nadu,Dhoti,1,860,UPI,Vel Couriers,No,No
+NH25132,2025-02-02,C1491,Andhra Pradesh,Other South,Saree,3,2140,UPI,Vel Couriers,No,No
+NH25133,2025-02-02,C1468,Karnataka,Other South,Bedsheet,1,1120,UPI,SwiftShip,Yes,No
+NH25133,2025-02-02,C1468,Karnataka,Other South,Bedsheet,1,1120,UPI,SwiftShip,Yes,No
+NH25134,2025-02-02,C1256,Tamil Nadu,Tamil Nadu,Saree,2,1850,UPI,Vel Couriers,No,No
+NH25135,2025-02-02,C1250,Gujarat,Rest of India,Bedsheet,1,840,COD,Vel Couriers,Yes,No
+NH25136,2025-02-02,C1204,West Bengal,Rest of India,Saree,1,3210,UPI,SwiftShip,No,No
+NH25137,2025-02-03,C1477,Tamil Nadu,Tamil Nadu,Saree,1,3660,COD,Vel Couriers ,No,No
+NH25138,2025-02-04,C1414,Tamil Nadu,Tamil Nadu,Saree,2,2750,Card,Vel Couriers,No,No
+NH25139,2025-02-04,C1149,Karnataka,Other South,Towel,2,310,COD,Vel Couriers,No,No
+NH25140,2025-02-05,C1261,Kerala,Other South,Saree,1,2760,COD,Vel Couriers,no,No
+NH25141,2025-02-05,C1232,Telangana,Other South,Bedsheet,1,920,Card,SwiftShip,No,No
+NH25142,2025-02-05,C1215,Tamil Nadu,Tamil Nadu,Saree,1,2220,UPI,Vel Couriers,No,No
+NH25143,2025-02-06,C1131,Tamil Nadu,Tamil Nadu,Saree,1,3660,UPI,SwiftShip,No,No
+NH25144,2025-02-06,C1121,Tamil Nadu,Tamil Nadu,Saree,1,3680,COD,Vel Couriers,No,No
+NH25145,2025-02-06,C1112,Tamil Nadu,Tamil Nadu,Bedsheet,1,1080,COD,SwiftShip,No,No
+NH25146,2025-02-07,C1092,Telangana,Other South,Towel,4,160,COD,SwiftShip,No,No
+NH25147,2025-02-07,C1265,Tamil Nadu,Tamil Nadu,Saree,1,4000,UPI,Vel Couriers,Yes,No
+NH25148,2025-02-07,C1531,Maharashtra,Rest of India,Saree,1,3190,COD,SwiftShip,No,No
+NH25149,2025-02-07,C1272,Tamil Nadu,Tamil Nadu,Bedsheet,3,770,Card,SwiftShip,No,No
+NH25150,2025-02-07,C1532,Tamil Nadu,Tamil Nadu,SAREE,1,2460,UPI,Vel Couriers,No,No
+NH25151,2025-02-08,C1505,Tamil Nadu,Tamil Nadu,Saree,1,1640,Card,Vel Couriers,No,No
+NH25151,2025-02-08,C1505,Tamil Nadu,Tamil Nadu,Saree,1,1640,Card,Vel Couriers,No,No
+NH25152,2025-02-08,C1464,Tamil Nadu,Tamil Nadu,Saree,1,3110,COD,Vel Couriers,No,No
+NH25153,2025-02-08,C1179,Maharashtra,Rest of India,Dhoti,1,760,UPI,SwiftShip,No,No
+NH25154,2025-02-08,C1448,Tamil Nadu,Tamil Nadu,Bedsheet,1,900,UPI,Vel Couriers,Yes,No
+NH25155,2025-02-08,C1291,Andhra Pradesh,Other South,Saree,2,2880,UPI,Vel Couriers,No,No
+NH25156,2025-02-09,C1513,Tamil Nadu,Tamil Nadu,Saree,1,1610,UPI,Vel Couriers,No,No
+NH25157,2025-02-10,C1158,Tamil Nadu,Tamil Nadu,Saree,1,"Rs 2,720",COD,SwiftShip,No,No
+NH25158,2025-02-10,C1181,Tamil Nadu,Tamil Nadu,Saree,1,4380,Card,Vel Couriers,No,No
+NH25159,2025-02-10,C1368,Tamil Nadu,Tamil Nadu,Saree,1,3810,UPI,SwiftShip,No,No
+NH25160,2025-02-11,C1156,Telangana,Other South,Towel,4,190,Card,Vel Couriers,Yes,No
+NH25161,2025-02-12,C1043,Tamil Nadu,Tamil Nadu,Saree,1,1890,UPI,Vel Couriers,No,No
+NH25162,2025-02-12,C1529,Gujarat,Rest of India,Saree,1,4460,UPI,Vel Couriers,No,No
+NH25163,2025-02-12,C1266,West Bengal,Rest of India,Saree,1,3920,UPI,SwiftShip,No,No
+NH25164,2025-02-13,C1264,Tamil Nadu,Tamil Nadu,Saree,1,2190,UPI,Vel Couriers,No,No
+NH25165,2025-02-14,C1031,Maharashtra,Rest of India,Bedsheet,3,1000,UPI,Vel Couriers,No,No
+NH25166,2025-02-14,C1418,Tamil Nadu,Tamil Nadu,Saree,1,3320,COD,Vel Couriers,No,No
+NH25167,2025-02-14,C1129,Tamil Nadu,Tamil Nadu,Dhoti,1,840,Card,Vel Couriers,No,No
+NH25168,2025-02-14,C1061,Maharashtra,Rest of India, Towel ,5,290,UPI,SwiftShip,No,No
+NH25169,2025-02-14,C1402,Tamil Nadu,Tamil Nadu,Saree,1,4370,UPI,Vel Couriers,No,No
+NH25170,14-02-2025,C1154,Kerala,Other South,Dhoti,1,460,COD,SwiftShip,No,No
+NH25171,2025-02-14,C1072,Tamil Nadu,Tamil Nadu,Dhoti,1,740,UPI,Vel Couriers,No,No
+NH25172,2025-02-14,C1155,Tamil Nadu,Tamil Nadu,Saree,1,3090,UPI,Vel Couriers,No,No
+NH25173,2025-02-16,C1187,Tamil Nadu,Tamil Nadu,Saree,1,2520,upi,Vel Couriers,No,No
+NH25174,2025-02-16,C1218,Tamil Nadu,Tamil Nadu,Bedsheet,1,900,COD,Vel Couriers,No,No
+NH25175,2025-02-16,C1285,Gujarat,Rest of India,Saree,1,3750,Card,SwiftShip,No,No
+NH25176,2025-02-16,C1469,Maharashtra,Rest of India,Dhoti,1,540,UPI,SwiftShip,Yes,No
+NH25177,2025-02-16,C1031,Maharashtra,Rest of India,Dhoti,1,520,UPI,SwiftShip,No,No
+NH25178,2025-02-16,C1012,Uttar Pradesh,Rest of India,Dhoti,1,540,UPI,SwiftShip,Yes,No
+NH25179,2025-02-18,C1244,Gujarat,Rest of India,Saree,1,3460,COD,SwiftShip,No,No
+NH25180,2025-02-18,C1228,Telangana,Other South,Towel,4,250,UPI,Vel Couriers,No,No
+NH25181,2025-02-18,C1155,Tamil Nadu,Tamil Nadu,Towel,4,150,UPI,Vel Couriers,No,No
+NH25182,2025-02-19,C1446,Tamil Nadu,Tamil Nadu,Towel,2,280,COD,Vel Couriers,No,No
+NH25183,19-02-2025,C1137,Tamil Nadu,Tamil Nadu,Bedsheet,1,1270,UPI,Vel Couriers,No,No
+NH25184,2025-02-19,C1512,Tamil Nadu,Tamil Nadu,Towel,5,340,UPI,Vel Couriers,No,No
+NH25185,2025-02-20,C1008,Tamil Nadu,Tamil Nadu,Bedsheet,1,1030,UPI,Vel Couriers,No,No
+NH25186,2025-02-20,C1213,Tamil Nadu,Tamil Nadu,Bedsheet,2,1060,UPI,Vel Couriers,No,No
+NH25187,2025-02-20,C1020,Tamil Nadu,Tamil Nadu,Bedsheet,2,890,UPI,SwiftShip,Yes,No
+NH25188,2025-02-20,C1140,Tamil Nadu,Tamil Nadu,Bedsheet,1,810,Card,SwiftShip,No,No
+NH25189,2025-02-20,C1529,Gujarat,Rest of India,Saree,1,3900,COD,Vel Couriers,Yes,No
+NH25190,2025-02-20,C1448,Tamil Nadu,Tamil Nadu,Towel,5,210,UPI,Vel Couriers,No,No
+NH25191,2025-02-21,C1231,Delhi,Rest of India,Saree,3,1980,COD,SwiftShip,Yes,No
+NH25192,2025-02-21,C1411,Tamil Nadu,Tamil Nadu,Saree,1,3120,Card,Vel Couriers,No,No
+NH25193,2025-02-21,C1007,Tamil Nadu,Tamil Nadu,Bedsheet,3,970, UPI ,Vel Couriers,No,No
+NH25193,2025-02-21,C1007,Tamil Nadu,Tamil Nadu,Bedsheet,3,970, UPI ,Vel Couriers,No,No
+NH25194,21-02-2025,C1218,Tamil Nadu,Tamil Nadu,Saree,1,1420,UPI,Vel Couriers,No,No
+NH25195,2025-02-22,C1278,Tamil Nadu,Tamil Nadu,Saree,1,3570,COD,Vel Couriers,No,No
+NH25196,2025-02-22,C1120,Tamil Nadu,Tamil Nadu,TOWEL,6,270,UPI,Vel Couriers,Yes,No
+NH25197,2025-02-22,C1003,Uttar Pradesh,Rest of India,Bedsheet,1,1160,UPI,SwiftShip,No,No
+NH25198,2025-02-22,C1455,Tamil Nadu,Tamil Nadu,Saree,2,1490,UPI,Vel Couriers,Yes,No
+NH25199,2025-02-23,C1328,Andhra Pradesh,Other South,Bedsheet,2,990,COD,SwiftShip,No,No
+NH25200,2025-02-23,C1133,Tamil Nadu,Tamil Nadu,Bedsheet,1,710,COD,Vel Couriers,No,No
+NH25201,2025-02-24,C1379,Telangana,Other South,Dhoti,2,790,COD,SwiftShip ,No,No
+NH25202,24-02-2025,C1464,Tamil Nadu,Tamil Nadu,Bedsheet,1,"Rs 1,190",COD,SwiftShip,No,No
+NH25203,2025-02-24,C1087,Karnataka,Other South,Towel,3,310,COD,Vel Couriers,No,No
+NH25204,2025-02-25,C1090,West Bengal,Rest of India,Saree,3,2030,UPI,Vel Couriers,No,No
+NH25205,2025-02-25,C1529,Gujarat,Rest of India,Saree,1,2270,COD,SwiftShip,No,No
+NH25206,2025-02-25,C1141,Tamil Nadu,Tamil Nadu, Saree ,2,1380,UPI,Vel Couriers,No,No
+NH25207,2025-02-25,C1461,Delhi,Rest of India,Towel,4,310,UPI,SwiftShip,Yes,No
+NH25208,2025-02-26,C1434,Uttar Pradesh,Rest of India,saree,2,1720,COD,SwiftShip,No,No
+NH25209,2025-02-27,C1043,Tamil Nadu,Tamil Nadu,Dhoti,2,570,COD,Vel Couriers,No,No
+NH25210,2025-02-28,C1452,Delhi,Rest of India,Bedsheet,1,760,UPI,SwiftShip,No,No
+NH25211,2025-02-28,C1101,Delhi,Rest of India,Saree,2,3960,UPI,Vel Couriers,No,No
+NH25212,2025-02-28,C1129,Tamil Nadu,Tamil Nadu,Bedsheet,1,1240,UPI,Vel Couriers,No,No
+NH25213,2025-03-01,C1492,Tamil Nadu,Tamil Nadu,Bedsheet,1,1210,COD,Vel Couriers,No,No
+NH25214,2025-03-01,C1198,Tamil Nadu,Tamil Nadu,Saree,2,Rs 2360,UPI,Vel Couriers,No,No
+NH25215,2025-03-02,C1336,Tamil Nadu,Tamil Nadu,Dhoti,1,450,UPI,SwiftShip,No,No
+NH25216,2025-03-02,C1077,Tamil Nadu,Tamil Nadu,Saree,2,2080,UPI,Vel Couriers,No,No
+NH25217,2025-03-02,C1198,Tamil Nadu,Tamil Nadu,Saree,2,4260,COD,Vel Couriers,No,No
+NH25218,2025-03-03,C1540,Gujarat,Rest of India,Saree,1,4210,COD,SwiftShip,Yes,No
+NH25219,2025-03-03,C1156,Telangana,Other South,Dhoti,2,530,COD,Vel Couriers,No,No
+NH25220,2025-03-04,C1486,Telangana,Other South,Bedsheet,3,1080, UPI ,Vel Couriers,Yes,No
+NH25221,2025-03-04,C1475,West Bengal,Rest of India,Saree,1,2970,UPI,SwiftShip,No,No
+NH25222,2025-03-04,C1483,Tamil Nadu,Tamil Nadu,Towel,6,150,UPI,Vel Couriers,No,No
+NH25223,2025-03-04,C1469,Maharashtra,Rest of India,Dhoti,1,560,UPI,SwiftShip,Yes,No
+NH25224,2025-03-04,C1432,Maharashtra,Rest of India,Bedsheet,1,660,COD,SwiftShip,No,No
+NH25225,2025-03-05,C1529,Gujarat,Rest of India,Saree,1,1780,UPI,SwiftShip,No,No
+NH25226,2025-03-05,C1408,West Bengal,Rest of India,Dhoti,1,550,UPI,SwiftShip,No,No
+NH25227,2025-03-05,C1283,Tamil Nadu,Tamil Nadu,Saree,1,3040,UPI,Vel Couriers,No,No
+NH25228,05-03-2025,C1525,Delhi,Rest of India,Saree,1,Rs 1450,UPI,SwiftShip,No,No
+NH25229,2025-03-06,C1469,Maharashtra,Rest of India,Towel,3,260,Card,SwiftShip,No,No
+NH25230,2025-03-06,C1077,Tamil Nadu,Tamil Nadu,Saree,1,2310,Card,Vel Couriers,No,No
+NH25231,2025-03-07,C1455,Tamil Nadu,Tamil Nadu,Saree,1,2730,UPI,Vel Couriers,No,No
+NH25232,2025-03-08,C1250,Gujarat,Rest of India,Towel,2,Rs 340,UPI,SwiftShip,No,No
+NH25233,2025-03-08,C1184,Kerala,Other South,Saree,1,3800,COD,Vel Couriers,No,Yes
+NH25234,2025-03-08,C1077,Tamil Nadu,Tamil Nadu,Saree,1,2530,UPI,Vel Couriers,No,No
+NH25235,2025-03-08,C1468,Karnataka,Other South,Saree,2,2610,COD,Vel Couriers,No,No
+NH25236,2025-03-09,C1194,Gujarat,Rest of India,Saree,1,3850,UPI,SwiftShip,Yes,No
+NH25237,2025-03-09,C1470,Tamil Nadu,Tamil Nadu,Saree,2,3920,Card,Vel Couriers,No,No
+NH25238,2025-03-10,C1112,Tamil Nadu,Tamil Nadu, Towel ,2,240,UPI,Vel Couriers,No,No
+NH25239,2025-03-10,C1043,Tamil Nadu,Tamil Nadu,Saree,2,2520,COD,Vel Couriers,No,No
+NH25240,2025-03-10,C1198,Tamil Nadu,Tamil Nadu,Towel,5,330,UPI,Vel Couriers,No,No
+NH25241,2025-03-10,C1058,Tamil Nadu,Tamil Nadu,Saree,1,1990,COD,Vel Couriers,No,No
+NH25242,2025-03-12,C1391,Tamil Nadu,Tamil Nadu,Towel,6,240,COD,SwiftShip,No,No
+NH25243,2025-03-12,C1468,Karnataka,Other South,Saree,2,2520,Card,SwiftShip,No,Yes
+NH25244,2025-03-12,C1347,Tamil Nadu,Tamil Nadu,Saree,1,1930,COD,SwiftShip,No,No
+NH25245,2025-03-12,C1418,Tamil Nadu,Tamil Nadu,Dhoti,2,790,card,Vel Couriers,No,No
+NH25246,2025-03-13,C1156,Telangana,Other South,Saree,1,3830,UPI,Vel Couriers,No,No
+NH25247,2025-03-13,C1537,Gujarat,Rest of India,Saree,1,3140,Card,Vel Couriers,No,No
+NH25248,14-03-2025,C1468,Karnataka,Other South,Bedsheet,3,710,COD,SwiftShip,No,No
+NH25249,2025-03-14,C1103,Tamil Nadu,Tamil Nadu,Saree,1,2460,UPI,SwiftShip,No,No
+NH25250,2025-03-15,C1424,Tamil Nadu,Tamil Nadu,Dhoti,1,540,UPI,Vel Couriers,No,No
+NH25251,2025-03-15,C1139,West Bengal,Rest of India,Saree,1,4150,UPI,SwiftShip,No,No
+NH25252,2025-03-16,C1217,Uttar Pradesh,Rest of India,Dhoti,1,540,COD,SwiftShip,No,No
+NH25253,2025-03-17,C1528,Tamil Nadu,Tamil Nadu,Dhoti,1,670,COD,Vel Couriers,No,No
+NH25254,2025-03-17,C1308,Tamil Nadu,Tamil Nadu,Saree,1,2430,UPI,Vel Couriers,No,No
+NH25255,2025-03-17,C1213,Tamil Nadu,Tamil Nadu,Dhoti,1,540,Card,Vel Couriers,No,No
+NH25256,2025-03-17,C1256,Tamil Nadu,Tamil Nadu,Bedsheet,1,1070,UPI,Vel Couriers,No,No
+NH25257,2025-03-17,C1245,Uttar Pradesh,Rest of India,Saree,3,3950,COD,Vel Couriers,No,Yes
+NH25258,2025-03-18,C1182,Uttar Pradesh,Rest of India,Bedsheet,2,1030, UPI ,SwiftShip,No,No
+NH25259,2025-03-18,C1198,Tamil Nadu,Tamil Nadu,Towel,6,240,UPI,Vel Couriers,No,No
+NH25260,2025-03-20,C1468,Karnataka,Other South,Saree,1,2470,UPI,SwiftShip,No,No
+NH25261,2025-03-21,C1398,Telangana,Other South,Dhoti,1,540,UPI,SwiftShip,No,No
+NH25262,2025-03-21,C1087,Karnataka,Other South,Towel,5,230,COD,SwiftShip,No,No
+NH25263,2025-03-22,C1043,Tamil Nadu,Tamil Nadu,Saree,2,2880, UPI ,Vel Couriers,No,No
+NH25264,2025-03-22,C1438,Karnataka,Other South,Dhoti,1,800,COD,SwiftShip,No,No
+NH25265,2025-03-22,C1384,Karnataka,Other South,Bedsheet,1,1360,UPI,SwiftShip,No,No
+NH25266,2025-03-22,C1237,Andhra Pradesh,Other South,Bedsheet,1,900,Card,Vel Couriers,No,No
+NH25267,2025-03-23,C1170,Delhi,Rest of India,Saree,3,3030,UPI,SwiftShip,No,No
+NH25268,2025-03-23,C1183,Uttar Pradesh,Rest of India,Saree,2,4280,UPI,SwiftShip,No,No
+NH25269,2025-03-23,C1237,Andhra Pradesh,Other South,Saree,3,3980,COD,SwiftShip,No,No
+NH25270,2025-03-23,C1243,Gujarat,Rest of India,Saree,1,3450,UPI,SwiftShip,No,No
+NH25271,2025-03-24,C1512,Tamil Nadu,Tamil Nadu,Dhoti,1,740,UPI,Vel Couriers,No,Yes
+NH25272,2025-03-25,C1344,Telangana,Other South,Towel,2,310,UPI,Vel Couriers,No,No
+NH25273,2025-03-26,C1528,Tamil Nadu,Tamil Nadu,Saree,2,4030,UPI,Vel Couriers,No,No
+NH25274,2025-03-27,C1259,Kerala,Other South,Dhoti,2,470,Card,SwiftShip,Yes,No
+NH25275,2025-03-27,C1132,Tamil Nadu,Tamil Nadu,Saree,1,2330,UPI,Vel Couriers,No,No
+NH25276,2025-03-28,C1017,Tamil Nadu,Tamil Nadu,Towel,6,280,Card,Vel Couriers,No,Yes
+NH25277,2025-03-28,C1435,Tamil Nadu,Tamil Nadu,Bedsheet,2,770,UPI,Vel Couriers,No,No
+NH25278,2025-03-28,C1159,Tamil Nadu,Tamil Nadu,Saree,1,2910,Card,Vel Couriers,No,No
+NH25279,2025-03-29,C1159,Tamil Nadu,Tamil Nadu,Dhoti,1,470,COD,Vel Couriers,No,No
+NH25280,2025-03-29,C1183,Uttar Pradesh,Rest of India,Dhoti,1,650,Card,SwiftShip,No,No
+NH25281,2025-03-29,C1243,Gujarat,Rest of India,Saree,2,3940,COD,SwiftShip,No,No
+NH25282,2025-03-30,C1182,Uttar Pradesh,Rest of India,Saree,1,4190,Card,SwiftShip,No,No
+NH25283,2025-03-30,C1412,Tamil Nadu,Tamil Nadu,Dhoti,2,480,UPI,Vel Couriers,No,Yes
+NH25284,2025-03-30,C1112,Tamil Nadu,Tamil Nadu,Saree,1,4270, UPI ,Vel Couriers ,No,No
+NH25285,2025-03-31,C1367,Maharashtra,Rest of India,Dhoti,1,Rs 890,UPI,SwiftShip,No,No
+NH25286,2025-03-31,C1529,Gujarat,Rest of India,Saree,3,2030,UPI,SwiftShip,No,No
+NH25287,2025-04-01,C1484,Kerala,Other South,Saree,1,2520,Card,SwiftShip,No,No
+NH25288,2025-04-02,C1304,Uttar Pradesh,Rest of India,Towel,2,150,UPI,SwiftShip,Yes,No
+NH25289,2025-04-02,C1198,Tamil Nadu,Tamil Nadu,Dhoti,2,600,UPI,Vel Couriers,No,No
+NH25290,2025-04-03,C1430,Tamil Nadu,Tamil Nadu,Bedsheet,1,740,COD,SwiftShip,No,Yes
+NH25291,2025-04-03,C1222,Telangana,Other South,Bedsheet,1,980,UPI,Vel Couriers,No,No
+NH25292,2025-04-03,C1456,Tamil Nadu,Tamil Nadu, Dhoti ,1,630,UPI,Vel Couriers,No,No
+NH25293,2025-04-03,C1532,Tamil Nadu,Tamil Nadu,Bedsheet,2,660,UPI,Vel Couriers,No,No
+NH25294,04-04-2025,C1180,Telangana,Other South,Towel,3,280,COD,SwiftShip,No,No
+NH25295,2025-04-04,C1359,Gujarat,Rest of India,Bedsheet,1,790,Card,SwiftShip,No,No
+NH25296,2025-04-04,C1230,Tamil Nadu,Tamil Nadu,Saree,1,1740,UPI,Vel Couriers,No,No
+NH25297,2025-04-04,C1349,Gujarat,Rest of India,Saree,1,1230,Card,SwiftShip ,Yes,No
+NH25298,2025-04-05,C1204,West Bengal,Rest of India,Towel,6,250,COD,SwiftShip,No,Yes
+NH25299,2025-04-05,C1043,Tamil Nadu,Tamil Nadu,Dhoti,1,810,UPI,Vel Couriers,Yes,No
+NH25300,2025-04-05,C1204,West Bengal,Rest of India,Saree,2,4170,UPI,SwiftShip,No,No
+NH25301,2025-04-06,C1087,Karnataka,Other South,Bedsheet,1,1200,Card,SwiftShip,Yes,No
+NH25302,2025-04-06,C1535,Delhi,Rest of India,Saree,1,2730,COD,SwiftShip,No,No
+NH25303,2025-04-07,C1286,Gujarat,Rest of India,Dhoti,1,530,UPI,SwiftShip,No,No
+NH25304,2025-04-08,C1536,Karnataka,Other South,Bedsheet,1,1290,COD,Vel Couriers,No,No
+NH25305,2025-04-08,C1448,Tamil Nadu,Tamil Nadu,Towel,4,240,UPI,Vel Couriers,No,No
+NH25306,2025-04-08,C1043,Tamil Nadu,Tamil Nadu,SAREE,1,3770,Card,Vel Couriers,No,No
+NH25307,2025-04-08,C1465,Tamil Nadu,Tamil Nadu, Saree ,1,3650,COD,SwiftShip,No,No
+NH25308,2025-04-09,C1156,Telangana,Other South,Bedsheet,1,970,UPI,SwiftShip,No,No
+NH25309,2025-04-09,C1159,Tamil Nadu,Tamil Nadu,Towel,5,290,Card,Vel Couriers,No,No
+NH25310,2025-04-09,C1491,Andhra Pradesh,Other South,Saree,2,4080,COD,SwiftShip,No,No
+NH25311,2025-04-09,C1523,Tamil Nadu,Tamil Nadu,Towel,6,270,COD,Vel Couriers,NO,No
+NH25312,2025-04-10,C1101,Delhi,Rest of India,Saree,2,1370,COD,Vel Couriers,Yes,No
+NH25313,2025-04-10,C1443,Tamil Nadu,Tamil Nadu,Towel,2,180,COD,SwiftShip,Yes,No
+NH25314,2025-04-10,C1391,Tamil Nadu,Tamil Nadu,Saree,1,2800,UPI,Vel Couriers,No,No
+NH25315,2025-04-10,C1184,Kerala,Other South,Saree,1,1680,Card,SwiftShip,No,No
+NH25316,2025-04-10,C1103,Tamil Nadu,Tamil Nadu,Bedsheet,1,730, UPI ,Vel Couriers,No,No
+NH25317,2025-04-10,C1493,Andhra Pradesh,Other South,Saree,1,2550,UPI,SwiftShip,No,No
+NH25318,2025-04-11,C1459,Tamil Nadu,Tamil Nadu,Saree,2,1670,Card,Vel Couriers,Yes,No
+NH25319,2025-04-11,C1391,Tamil Nadu,Tamil Nadu,Towel,5,310,COD,Vel Couriers ,No,No
+NH25320,2025-04-14,C1152,Kerala,Other South,Towel,4,340,COD,SwiftShip,No,No
+NH25321,2025-04-14,C1313,Uttar Pradesh,Rest of India,Dhoti,1,780,cod,SwiftShip,No,No
+NH25322,2025-04-14,C1465,Tamil Nadu,Tamil Nadu, Dhoti ,1,680,COD,Vel Couriers,No,No
+NH25323,2025-04-15,C1394,Uttar Pradesh,Rest of India,Saree,1,2290,UPI,SwiftShip,No,No
+NH25324,2025-04-15,C1418,Tamil Nadu,Tamil Nadu,Bedsheet,2,1370,Card,Vel Couriers,No,No
+NH25325,2025-04-15,C1379,Telangana,Other South,Bedsheet,1,950,UPI,Vel Couriers,No,No
+NH25326,2025-04-15,C1393,Tamil Nadu,Tamil Nadu,Dhoti,1,820,COD,Vel Couriers,No,No
+NH25327,2025-04-16,C1145,Tamil Nadu,Tamil Nadu,Bedsheet,1,1190,UPI,Vel Couriers,No,No
+NH25328,2025-04-16,C1033,Tamil Nadu,Tamil Nadu,Dhoti,1,900,COD,SwiftShip,No,No
+NH25329,2025-04-16,C1087,Karnataka,Other South,Dhoti,1,890,UPI,SwiftShip,Yes,No
+NH25330,2025-04-16,C1437,Gujarat,Rest of India,Saree,1,3860,UPI,SwiftShip,No,No
+NH25331,2025-04-17,C1408,West Bengal,Rest of India,Towel,5,200,COD,Vel Couriers,Yes,No
+NH25332,2025-04-17,C1285,Gujarat,Rest of India,Towel,2,160,UPI,SwiftShip,No,No
+NH25333,2025-04-18,C1166,Telangana,Other South,Towel,2,200,UPI,SwiftShip,No,No
+NH25334,2025-04-18,C1432,Maharashtra,Rest of India,Dhoti,1,680,COD,SwiftShip,Yes,No
+NH25335,2025-04-19,C1449,Tamil Nadu,Tamil Nadu,TOWEL,6,240,COD,Vel Couriers,No,No
+NH25336,2025-04-19,C1204,West Bengal,Rest of India, Saree ,3,2800,UPI,Vel Couriers,Yes,No
+NH25337,2025-04-19,C1141,Tamil Nadu,Tamil Nadu,Bedsheet,1,760,UPI,Vel Couriers,No,No
+NH25338,2025-04-19,C1428,Karnataka,Other South,Saree,1,2740,UPI,Vel Couriers,No,No
+NH25339,2025-04-20,C1152,Kerala,Other South,Towel,2,160,UPI,Vel Couriers,No,No
+NH25340,2025-04-21,C1430,Tamil Nadu,Tamil Nadu,Dhoti,2,610,UPI,SwiftShip ,No,No
+NH25341,2025-04-21,C1159,Tamil Nadu,Tamil Nadu,Saree,1,3880,COD,Vel Couriers,No,Yes
+NH25342,2025-04-21,C1344,Telangana,Other South,Dhoti,1,630,COD,SwiftShip,No,No
+NH25343,2025-04-22,C1198,Tamil Nadu,Tamil Nadu,Towel,3,160,COD,Vel Couriers,No,No
+NH25344,2025-04-22,C1198,Tamil Nadu,Tamil Nadu,Dhoti,1,490,COD,Vel Couriers,No,No
+NH25345,2025-04-22,C1266,West Bengal,Rest of India,Saree,1,2960,UPI,SwiftShip,No,Yes
+NH25346,2025-04-23,C1441,Tamil Nadu,Tamil Nadu,Dhoti,1,700,UPI,SwiftShip,No,No
+NH25346,2025-04-23,C1441,Tamil Nadu,Tamil Nadu,Dhoti,1,700,UPI,SwiftShip,No,No
+NH25347,2025-04-24,C1218,Tamil Nadu,Tamil Nadu,Saree,2,3490,Card,Vel Couriers,No,No
+NH25348,2025-04-25,C1400,Tamil Nadu,Tamil Nadu,Saree,1,4330,COD,Vel Couriers,No,No
+NH25349,2025-04-25,C1102,Tamil Nadu,Tamil Nadu,Bedsheet,2,1270,COD,Vel Couriers,No,No
+NH25350,2025-04-25,C1112,Tamil Nadu,Tamil Nadu,Saree,1,1400,COD,Vel Couriers,No,No
+NH25351,2025-04-25,C1529,Gujarat,Rest of India,Dhoti,1,710,COD,Vel Couriers,No,No
+NH25352,2025-04-25,C1049,Telangana,Other South,Towel,5,150,Card,SwiftShip,Yes,No
+NH25353,2025-04-25,C1156,Telangana,Other South,Towel,4,180,UPI,SwiftShip,No,No
+NH25354,2025-04-25,C1236,Andhra Pradesh,Other South,Towel,5,340,Card,Vel Couriers,no,No
+NH25355,26-04-2025,C1358,Tamil Nadu,Tamil Nadu,Dhoti,1,610,UPI,SwiftShip,No,No
+NH25356,2025-04-28,C1102,Tamil Nadu,Tamil Nadu,Dhoti,2,690,COD,Vel Couriers,No,No
+NH25357,2025-04-28,C1411,Tamil Nadu,Tamil Nadu,Saree,2,1450,Card,Vel Couriers,No,No
+NH25358,2025-04-28,C1400,Tamil Nadu,Tamil Nadu,Saree,3,2850,UPI,Vel Couriers,No,No
+NH25359,2025-04-28,C1198,Tamil Nadu,Tamil Nadu,Dhoti,1,600,COD,Vel Couriers,No,No
+NH25360,2025-04-28,C1489,Tamil Nadu,Tamil Nadu,Saree,1,3100,UPI,Vel Couriers,No,No
+NH25361,2025-04-28,C1404,Karnataka,Other South,Dhoti,2,820,Card,SwiftShip,No,No
+NH25362,2025-04-28,C1326,Kerala,Other South,Dhoti,3,900,COD,SwiftShip,No,No
+NH25363,2025-04-30,C1061,Maharashtra,Rest of India,Saree,1,2570,Card,Vel Couriers,No,No
+NH25364,2025-04-30,C1181,Tamil Nadu,Tamil Nadu,Saree,1,3260,COD,SwiftShip,No,No
+NH25365,2025-04-30,C1469,Maharashtra,Rest of India,Saree,3,1750,UPI,SwiftShip,No,No
+NH25366,2025-04-30,C1531,Maharashtra,Rest of India,Towel,4,200,Card,SwiftShip,No,No
+NH25367,2025-04-30,C1230,Tamil Nadu,Tamil Nadu,Saree,1,1550,UPI,Vel Couriers,No,No
+NH25368,2025-05-01,C1115,Tamil Nadu,Tamil Nadu,Towel,2,180,UPI,Vel Couriers,No,No
+NH25369,2025-05-01,C1404,Karnataka,Other South,Bedsheet,2,900,COD,SwiftShip,No,No
+NH25370,2025-05-01,C1009,Delhi,Rest of India,Saree,2,Rs 3830,cod,Vel Couriers,No,No
+NH25371,2025-05-01,C1446,Tamil Nadu,Tamil Nadu,Saree,2,1220,COD,SwiftShip,NO,No
+NH25372,2025-05-02,C1391,Tamil Nadu,Tamil Nadu,Bedsheet,2,1010,COD,Vel Couriers,No,No
+NH25373,2025-05-03,C1164,Tamil Nadu,Tamil Nadu,Saree,2,2500,Card,SwiftShip,No,No
+NH25374,03-05-2025,C1468,Karnataka,Other South,Saree,1,"Rs 2,000",UPI,SwiftShip,No,No
+NH25375,2025-05-03,C1178,Tamil Nadu,Tamil Nadu,Bedsheet,2,1190,UPI,Vel Couriers,No,No
+NH25376,2025-05-04,C1141,Tamil Nadu,Tamil Nadu,Bedsheet,1,1250,UPI,Vel Couriers,No,No
+NH25377,2025-05-05,C1123,Uttar Pradesh,Rest of India,Saree,1,3340,COD,SwiftShip,No,No
+NH25378,05-05-2025,C1434,Uttar Pradesh,Rest of India,Saree,3,"Rs 1,990",COD,SwiftShip,No,No
+NH25379,2025-05-06,C1250,Gujarat,Rest of India,Saree,2,2780,COD,SwiftShip,No,No
+NH25380,2025-05-07,C1026,Telangana,Other South,TOWEL,4,280,COD,Vel Couriers,No,No
+NH25381,2025-05-07,C1131,Tamil Nadu,Tamil Nadu,Dhoti,2,670,COD,Vel Couriers,No,No
+NH25382,2025-05-07,C1340,Tamil Nadu,Tamil Nadu,Dhoti,1,650,COD,Vel Couriers,No,No
+NH25383,2025-05-07,C1486,Telangana,Other South,Saree,1,3390,COD,Vel Couriers,Yes,No
+NH25384,2025-05-08,C1159,Tamil Nadu,Tamil Nadu,Dhoti,1,640,cod,SwiftShip,No,No
+NH25385,2025-05-11,C1093,Telangana,Other South,Saree,3,2260,UPI,Vel Couriers,No,No
+NH25386,2025-05-11,C1279,Maharashtra,Rest of India,Saree,1,1650,COD,SwiftShip,Yes,No
+NH25387,2025-05-11,C1164,Tamil Nadu,Tamil Nadu,Saree,1,3040,UPI,Vel Couriers,No,No
+NH25388,2025-05-12,C1178,Tamil Nadu,Tamil Nadu,Saree,2,4090,UPI,Vel Couriers,No,No
+NH25389,2025-05-12,C1156,Telangana,Other South,Dhoti,1,790,COD,Vel Couriers,No,No
+NH25390,2025-05-12,C1213,Tamil Nadu,Tamil Nadu,Dhoti,2,790,UPI,Vel Couriers,No,No
+NH25391,2025-05-13,C1250,Gujarat,Rest of India,Towel,2,300,Card,SwiftShip,No,No
+NH25392,2025-05-13,C1376,Karnataka,Other South,Bedsheet,1,1380,COD,SwiftShip,no,No
+NH25393,2025-05-15,C1121,Tamil Nadu,Tamil Nadu,Dhoti,1,600,COD,Vel Couriers,No,No
+NH25394,2025-05-15,C1134,Gujarat,Rest of India,Dhoti,2,460,upi,SwiftShip,No,No
+NH25395,2025-05-15,C1133,Tamil Nadu,Tamil Nadu,Towel,3,270,COD,Vel Couriers,No,No
+NH25396,2025-05-16,C1253,West Bengal,Rest of India,Bedsheet,1,710,UPI,SwiftShip,No,No
+NH25397,2025-05-16,C1517,Karnataka,Other South,Bedsheet,3,640,UPI,SwiftShip,No,No
+NH25398,2025-05-16,C1072,Tamil Nadu,Tamil Nadu,Saree,2,4130,UPI,Vel Couriers,No,No
+NH25399,2025-05-16,C1149,Karnataka,Other South,Towel,5,160,COD,SwiftShip,No,No
+NH25400,2025-05-17,C1372,Andhra Pradesh,Other South,Saree,1,3890,UPI,SwiftShip,No,No
+NH25401,2025-05-18,C1468,Karnataka,Other South,Saree,1,3980,UPI,SwiftShip,Yes,No
+NH25402,2025-05-18,C1307,Tamil Nadu,Tamil Nadu,Towel,3,160,COD,SwiftShip,No,No
+NH25403,2025-05-19,C1369,Andhra Pradesh,Other South,Saree,2,1430,UPI,Vel Couriers,No,No
+NH25404,2025-05-20,C1356,Tamil Nadu,Tamil Nadu,Towel,2,310,UPI,SwiftShip,No,No
+NH25405,2025-05-20,C1051,Telangana,Other South,Saree,1,2430,COD,SwiftShip,No,No
+NH25406,2025-05-20,C1052,Delhi,Rest of India,Saree,1,4340,Card,SwiftShip,No,No
+NH25407,2025-05-20,C1320,Tamil Nadu,Tamil Nadu,Towel,3,320,COD,SwiftShip,No,No
+NH25408,2025-05-21,C1310,Tamil Nadu,Tamil Nadu,Towel,3,240,COD,SwiftShip,No,No
+NH25409,2025-05-21,C1265,Tamil Nadu,Tamil Nadu,Dhoti,1,720,COD,Vel Couriers,No,No
+NH25410,2025-05-21,C1529,Gujarat,Rest of India,Saree,1,2030,UPI,SwiftShip,No,No
+NH25411,2025-05-22,C1263,Telangana,Other South,Saree,2,3730,UPI,SwiftShip,No,No
+NH25412,2025-05-22,C1156,Telangana,Other South,Saree,1,3790,UPI,SwiftShip,No,No
+NH25413,2025-05-22,C1431,Gujarat,Rest of India,Saree,1,Rs 2180,Card,SwiftShip,No,No
+NH25414,2025-05-22,C1039,Tamil Nadu,Tamil Nadu,Saree,1,4470,UPI,Vel Couriers,No,No
+NH25415,2025-05-23,C1212,Karnataka,Other South,Saree,1,2620,UPI,Vel Couriers,No,No
+NH25416,2025-05-23,C1194,Gujarat,Rest of India,Bedsheet,1,1360,UPI,SwiftShip,No,No
+NH25417,2025-05-23,C1231,Delhi,Rest of India,Saree,1,3550,COD,Vel Couriers,No,No
+NH25418,2025-05-24,C1446,Tamil Nadu,Tamil Nadu,Towel,3,290,COD,Vel Couriers,No,No
+NH25419,2025-05-24,C1327,Tamil Nadu,Tamil Nadu,Dhoti,1,Rs 700,UPI,Vel Couriers,No,No
+NH25420,2025-05-24,C1327,Tamil Nadu,Tamil Nadu,Saree,2,2230,COD,Vel Couriers,No,No
+NH25421,2025-05-26,C1311,Andhra Pradesh,Other South, Bedsheet ,1,1370,COD,SwiftShip,No,No
+NH25422,2025-05-26,C1493,Andhra Pradesh,Other South,Dhoti,2,890,COD,Vel Couriers,No,No
+NH25423,2025-05-27,C1416,Tamil Nadu,Tamil Nadu,Towel,5,180,UPI,Vel Couriers,Yes,No
+NH25424,2025-05-27,C1483,Tamil Nadu,Tamil Nadu,Bedsheet,1,780,UPI,Vel Couriers,No,No
+NH25425,2025-05-27,C1103,Tamil Nadu,Tamil Nadu,Saree,1,3490,Card,Vel Couriers,No,No
+NH25426,27-05-2025,C1308,Tamil Nadu,Tamil Nadu,Saree,2,3070,UPI,Vel Couriers,No,No
+NH25427,2025-05-27,C1119,Maharashtra,Rest of India,Dhoti,1,640,COD,SwiftShip,No,No
+NH25428,2025-05-28,C1171,Gujarat,Rest of India,Saree,1,2680,COD,SwiftShip,No,No
+NH25429,2025-05-28,C1310,Tamil Nadu,Tamil Nadu,Saree,1,4420,UPI,Vel Couriers,No,No
+NH25430,2025-05-28,C1398,Telangana,Other South,Dhoti,1,640,COD,Vel Couriers,No,No
+NH25431,2025-05-29,C1228,Telangana,Other South,Towel,4,200,COD,Vel Couriers,No,No
+NH25432,2025-05-30,C1121,Tamil Nadu,Tamil Nadu,Bedsheet,1,790,UPI,Vel Couriers,No,No
+NH25433,2025-05-30,C1379,Telangana,Other South,Saree,1,2240,UPI,SwiftShip,Yes,No
+NH25434,2025-05-30,C1181,Tamil Nadu,Tamil Nadu,Bedsheet,1,600,UPI,Vel Couriers,No,No
+NH25435,2025-05-31,C1525,Delhi,Rest of India,Bedsheet,1,1280,COD,SwiftShip,No,No
+NH25436,2025-06-01,C1137,Tamil Nadu,Tamil Nadu,Saree,2,3230,UPI,Vel Couriers,No,No
+NH25437,2025-06-02,C1285,Gujarat,Rest of India,Saree,1,3130,COD,Vel Couriers,No,No
+NH25438,2025-06-02,C1469,Maharashtra,Rest of India,Saree,1,"Rs 3,420",COD,SwiftShip,No,No
+NH25439,2025-06-02,C1178,Tamil Nadu,Tamil Nadu,Dhoti,1,570,Card,Vel Couriers,No,No
+NH25440,2025-06-02,C1156,Telangana,Other South,Bedsheet,2,990,UPI,Vel Couriers,No,No
+NH25441,2025-06-02,C1022,Tamil Nadu,Tamil Nadu,Saree,1,4460,UPI,SwiftShip,No,No
+NH25442,2025-06-02,C1164,Tamil Nadu,Tamil Nadu,Saree,1,2260,COD,Vel Couriers,No,No
+NH25443,2025-06-02,C1112,Tamil Nadu,Tamil Nadu,Saree,1,2820,UPI,Vel Couriers,No,No
+NH25444,2025-06-03,C1240,Tamil Nadu,Tamil Nadu,Bedsheet,1,1170,UPI,Vel Couriers,No,No
+NH25445,2025-06-03,C1430,Tamil Nadu,Tamil Nadu,Bedsheet,1,770,UPI,Vel Couriers,No,No
+NH25446,2025-06-03,C1310,Tamil Nadu,Tamil Nadu,Saree,2,3420,Card,Vel Couriers,No,No
+NH25447,2025-06-03,C1204,West Bengal,Rest of India,Dhoti,1,750,COD,SwiftShip,No,No
+NH25448,2025-06-04,C1431,Gujarat,Rest of India,Saree,3,3740,UPI,SwiftShip,No,No
+NH25449,2025-06-04,C1368,Tamil Nadu,Tamil Nadu,Towel,-2,170,UPI,SwiftShip,No,No
+NH25450,2025-06-04,C1050,Kerala,Other South,Saree,2,1620,UPI,SwiftShip,Yes,No
+NH25451,2025-06-05,C1515,Karnataka,Other South,TOWEL,6,210,UPI,Vel Couriers,No,No
+NH25452,05-06-2025,C1129,Tamil Nadu,Tamil Nadu,Dhoti,1,450,COD,Vel Couriers ,Yes,No
+NH25453,2025-06-05,C1140,Tamil Nadu,Tamil Nadu,Saree,1,2720,UPI,Vel Couriers,No,No
+NH25454,05-06-2025,C1434,Uttar Pradesh,Rest of India,Bedsheet,2,1250,COD,SwiftShip,Yes,No
+NH25455,2025-06-06,C1438,Karnataka,Other South,Saree,1,2290,UPI,SwiftShip,No,No
+NH25456,2025-06-06,C1265,Tamil Nadu,Tamil Nadu,Saree,1,2520,UPI,Vel Couriers,No,No
+NH25457,2025-06-06,C1483,Tamil Nadu,Tamil Nadu,Saree,1,"Rs 2,980",UPI,Vel Couriers,No,No
+NH25458,2025-06-07,C1504,Tamil Nadu,Tamil Nadu,Bedsheet,2,900,UPI,Vel Couriers,No,No
+NH25459,2025-06-07,C1338,Tamil Nadu,Tamil Nadu,Saree,1,1340,UPI,Vel Couriers,No,No
+NH25460,2025-06-08,C1470,Tamil Nadu,Tamil Nadu,Saree,1,1330,Card,Vel Couriers,No,No
+NH25461,2025-06-09,C1204,West Bengal,Rest of India,Saree,2,2890,COD,SwiftShip,No,No
+NH25462,2025-06-09,C1483,Tamil Nadu,Tamil Nadu,Bedsheet,1,Rs 1370,COD,Vel Couriers,No,No
+NH25463,2025-06-10,C1332,Tamil Nadu,Tamil Nadu,Bedsheet,1,850,UPI,Vel Couriers,No,No
+NH25464,2025-06-11,C1148,Tamil Nadu,Tamil Nadu,Bedsheet,1,960,COD,Vel Couriers,Yes,No
+NH25465,2025-06-11,C1281,Tamil Nadu,Tamil Nadu,dhoti,1,820,COD,Vel Couriers,No,No
+NH25466,2025-06-11,C1179,Maharashtra,Rest of India,Bedsheet,1,840,UPI,SwiftShip,No,No
+NH25467,2025-06-12,C1512,Tamil Nadu,Tamil Nadu,Towel,6,200,Card,Vel Couriers,No,No
+NH25468,2025-06-12,C1385,Tamil Nadu,Tamil Nadu,Saree,1,1420,COD,Vel Couriers,No,No
+NH25469,2025-06-12,C1348,Tamil Nadu,Tamil Nadu,Bedsheet,1,1100,UPI,SwiftShip,No,No
+NH25470,2025-06-13,C1038,Tamil Nadu,Tamil Nadu,Saree,1,4160,UPI,Vel Couriers,No,No
+NH25471,2025-06-14,C1136,Tamil Nadu,Tamil Nadu,Dhoti,1,710,Card,Vel Couriers,No,No
+NH25472,2025-06-14,C1027,Kerala,Other South,Bedsheet,2,1120,card,Vel Couriers,No,No
+NH25473,2025-06-14,C1448,Tamil Nadu,Tamil Nadu,Saree,1,2410,UPI,Vel Couriers,Yes,No
+NH25474,2025-06-15,C1097,Tamil Nadu,Tamil Nadu,Dhoti,2,640,UPI,Vel Couriers,No,No
+NH25475,2025-06-16,C1131,Tamil Nadu,Tamil Nadu,Saree,1,2860,UPI,Vel Couriers,No,No
+NH25476,2025-06-16,C1026,Telangana,Other South,Saree,2,4460,Card,SwiftShip,No,No
+NH25477,2025-06-17,C1204,West Bengal,Rest of India,Saree,1,3000,UPI,SwiftShip,No,No
+NH25478,2025-06-17,C1043,Tamil Nadu,Tamil Nadu,Saree,2,Rs 1710,COD,Vel Couriers,No,No
+NH25479,2025-06-17,C1424,Tamil Nadu,Tamil Nadu,Towel,5,240,UPI,Vel Couriers,No,No
+NH25480,2025-06-17,C1289,Telangana,Other South,Bedsheet,2,660,Card,Vel Couriers,No,No
+NH25481,2025-06-17,C1218,Tamil Nadu,Tamil Nadu,Bedsheet,1,790,COD,Vel Couriers,No,No
+NH25482,2025-06-18,C1483,Tamil Nadu,Tamil Nadu,Dhoti,1,530,UPI,Vel Couriers,No,No
+NH25483,2025-06-18,C1028,Kerala,Other South,Towel,5,250,UPI,SwiftShip,No,No
+NH25484,2025-06-18,C1361,Delhi,Rest of India,Saree,1,4280,UPI,SwiftShip,No,No
+NH25485,2025-06-18,C1074,Tamil Nadu,Tamil Nadu,Dhoti,1,Rs 830,UPI,Vel Couriers,No,No
+NH25486,2025-06-18,C1218,Tamil Nadu,Tamil Nadu,Saree,1,1440,UPI,Vel Couriers,No,No
+NH25487,2025-06-19,C1372,Andhra Pradesh,Other South,Bedsheet,2,1220,UPI,SwiftShip,NO,No
+NH25488,2025-06-19,C1040,Tamil Nadu,Tamil Nadu,Saree,1,3440,COD,Vel Couriers,No,No
+NH25489,2025-06-19,C1022,Tamil Nadu,Tamil Nadu,Towel,6,230,COD,Vel Couriers,No,No
+NH25490,2025-06-19,C1532,Tamil Nadu,Tamil Nadu,Towel,4,290,UPI,Vel Couriers,No,No
+NH25491,2025-06-19,C1089,Tamil Nadu,Tamil Nadu,Saree,1,2040,COD,Vel Couriers,No,No
+NH25492,2025-06-19,C1432,Maharashtra,Rest of India,Bedsheet,1,1390,UPI,SwiftShip,No,No
+NH25493,2025-06-19,C1178,Tamil Nadu,Tamil Nadu,Saree,1,3130,UPI,SwiftShip,No,No
+NH25494,2025-06-20,C1077,Tamil Nadu,Tamil Nadu,Bedsheet,1,1250,COD,Vel Couriers,No,No
+NH25495,2025-06-20,C1367,Maharashtra,Rest of India,Bedsheet,1,760,COD,SwiftShip,No,No
+NH25496,2025-06-21,C1263,Telangana,Other South,Dhoti,1,670,UPI,Vel Couriers,No,No
+NH25497,2025-06-21,C1495,Tamil Nadu,Tamil Nadu,Bedsheet,1,650,COD,Vel Couriers,No,No
+NH25498,2025-06-22,C1237,Andhra Pradesh,Other South,Towel,6,150,UPI,Vel Couriers,No,No
+NH25499,2025-06-22,C1188,Karnataka,Other South,Saree,1,3910,COD,SwiftShip,Yes,No
+NH25500,2025-06-22,C1373,West Bengal,Rest of India,Saree,2,1300,UPI,Vel Couriers,No,No
+NH25501,2025-06-22,C1495,Tamil Nadu,Tamil Nadu,Towel,6,310,COD,Vel Couriers,No,No
+NH25502,2025-06-22,C1266,West Bengal,Rest of India,Saree,1,3100,UPI,Vel Couriers,No,No
+NH25503,2025-06-22,C1310,Tamil Nadu,Tamil Nadu,Saree,3,2460,Card,Vel Couriers,No,No
+NH25503,2025-06-22,C1310,Tamil Nadu,Tamil Nadu,Saree,3,2460,Card,Vel Couriers,No,No
+NH25504,2025-06-23,C1304,Uttar Pradesh,Rest of India,Saree,1,3590,COD,SwiftShip,Yes,No
+NH25505,2025-06-23,C1098,Delhi,Rest of India,Dhoti,2,570,UPI,SwiftShip,No,Yes
+NH25506,2025-06-23,C1420,Tamil Nadu,Tamil Nadu,Saree,2,4040,COD,Vel Couriers,No,No
+NH25507,2025-06-23,C1434,Uttar Pradesh,Rest of India,Bedsheet,2,800,COD,SwiftShip,No,No
+NH25508,2025-06-23,C1073,Gujarat,Rest of India, Dhoti ,1,670,COD,Vel Couriers,Yes,No
+NH25509,24-06-2025,C1204,West Bengal,Rest of India,Towel,,190,UPI,Vel Couriers,No,No
+NH25510,2025-06-24,C1038,Tamil Nadu,Tamil Nadu,Saree,1,1870,Card,Vel Couriers,No,No
+NH25511,2025-06-24,C1122,Tamil Nadu,Tamil Nadu,Towel,6,190,Card,Vel Couriers,No,No
+NH25512,2025-06-25,C1468,Karnataka,Other South,Saree,2,3620,UPI,Vel Couriers,Yes,No
+NH25513,2025-06-25,C1504,Tamil Nadu,Tamil Nadu,Saree,1,3850,UPI,Vel Couriers,No,No
+NH25514,2025-06-25,C1093,Telangana,Other South,Dhoti,1,810,Card,Vel Couriers,No,No
+NH25515,2025-06-25,C1193,Tamil Nadu,Tamil Nadu,Saree,2,3240,UPI,Vel Couriers,No,No
+NH25516,2025-06-26,C1483,Tamil Nadu,Tamil Nadu,Saree,1,1980,COD,Vel Couriers,No,No
+NH25516,2025-06-26,C1483,Tamil Nadu,Tamil Nadu,Saree,1,1980,COD,Vel Couriers,No,No
+NH25517,2025-06-26,C1536,Karnataka,Other South,Bedsheet,1,890,UPI,SwiftShip,No,No
+NH25518,2025-06-26,C1524,Kerala,Other South,Towel,4,220,COD,Vel Couriers,No,No
+NH25519,2025-06-26,C1308,Tamil Nadu,Tamil Nadu,Towel,6,190,COD,Vel Couriers,No,No
+NH25520,2025-06-26,C1131,Tamil Nadu,Tamil Nadu,Saree,1,1300,UPI,Vel Couriers,No,No
+NH25521,2025-06-26,C1469,Maharashtra,Rest of India,Saree,1,4200,Card,Vel Couriers,No,No
+NH25522,2025-06-28,C1438,Karnataka,Other South,Saree,3,1830,UPI,Vel Couriers,No,No
+NH25523,2025-06-28,C1180,Telangana,Other South,Saree,1,3350,COD,SwiftShip,No,No
+NH25524,2025-06-28,C1133,Tamil Nadu,Tamil Nadu,Saree,2,2260,COD,Vel Couriers,No,No
+NH25525,2025-06-28,C1346,Karnataka,Other South,Towel,6,310,UPI,SwiftShip,No,No
+NH25526,2025-06-28,C1149,Karnataka,Other South,Saree,1,3740,UPI,SwiftShip,No,No
+NH25527,2025-06-29,C1133,Tamil Nadu,Tamil Nadu,Saree,1,3780,UPI,Vel Couriers,No,Yes
+NH25528,2025-06-29,C1529,Gujarat,Rest of India,Saree,1,1450,COD,SwiftShip,No,No
+NH25529,2025-06-29,C1458,Karnataka,Other South,Dhoti,2,480,UPI,SwiftShip,No,No
+NH25530,2025-06-30,C1234,Maharashtra,Rest of India,Saree,2,3300,COD,SwiftShip,No,No
+NH25531,2025-06-30,C1331,Kerala,Other South,Saree,1,1640,COD,SwiftShip,No,No
+NH25532,2025-07-01,C1234,Maharashtra,Rest of India,Bedsheet,1,850,UPI,SwiftShip,No,No
+NH25533,2025-07-01,C1517,Karnataka,Other South,Saree,1,2410,Card,SwiftShip,No,No
+NH25534,2025-07-01,C1479,Tamil Nadu,Tamil Nadu,Towel,4,280,COD,SwiftShip,No,No
+NH25535,2025-07-01,C1141,Tamil Nadu,Tamil Nadu,Towel,6,340,Card,Vel Couriers,No,No
+NH25536,2025-07-01,C1250,Gujarat,Rest of India,Bedsheet,1,1070,COD,SwiftShip,No,No
+NH25537,2025-07-01,C1204,West Bengal,Rest of India,Saree,1,3260,UPI,SwiftShip,No,No
+NH25538,2025-07-01,C1345,West Bengal,Rest of India,Bedsheet,1,1020,COD,SwiftShip,No,No
+NH25539,2025-07-01,C1441,Tamil Nadu,Tamil Nadu,Bedsheet,1,650,UPI,Vel Couriers,No,No
+NH25540,2025-07-02,C1007,Tamil Nadu,Tamil Nadu,Saree,1,3690,UPI,Vel Couriers,No,No
+NH25541,2025-07-02,C1196,Andhra Pradesh,Other South,Saree,2,1740,UPI,SwiftShip,Yes,No
+NH25542,2025-07-02,C1532,Tamil Nadu,Tamil Nadu,Saree,1,2410,Card,Vel Couriers,No,No
+NH25543,2025-07-03,C1205,Gujarat,Rest of India,Towel,3,180,UPI,SwiftShip,No,No
+NH25544,2025-07-03,C1159,Tamil Nadu,Tamil Nadu,Saree,2,2260,UPI,Vel Couriers,No,No
+NH25545,2025-07-03,C1279,Maharashtra,Rest of India,Bedsheet,3,730,COD,Vel Couriers,No,No
+NH25546,2025-07-03,C1336,Tamil Nadu,Tamil Nadu,Saree,2,3150,Card,Vel Couriers,No,No
+NH25547,2025-07-04,C1540,Gujarat,Rest of India,Saree,2,3690,Card,SwiftShip,No,No
+NH25548,2025-07-04,C1010,Gujarat,Rest of India,Saree,1,2710,UPI,Vel Couriers,Yes,No
+NH25549,2025-07-05,C1131,Tamil Nadu,Tamil Nadu,Dhoti,2,570,COD,Vel Couriers,No,No
+NH25550,2025-07-05,C1524,Kerala,Other South,Saree,2,4210,Card,Vel Couriers,No,No
+NH25551,2025-07-05,C1404,Karnataka,Other South,Saree,1,2050,UPI,Vel Couriers,No,No
+NH25552,2025-07-05,C1367,Maharashtra,Rest of India,Bedsheet,2,1110,Card,SwiftShip,Yes,No
+NH25553,2025-07-06,C1198,Tamil Nadu,Tamil Nadu,Dhoti,2,720,UPI,Vel Couriers,No,No
+NH25554,2025-07-06,C1004,Tamil Nadu,Tamil Nadu,Bedsheet,1,1130,UPI,Vel Couriers,No,Yes
+NH25555,2025-07-06,C1149,Karnataka,Other South,Saree,1,1900,Card,Vel Couriers,No,No
+NH25556,2025-07-06,C1446,Tamil Nadu,Tamil Nadu,Bedsheet,1,770,COD,SwiftShip,No,Yes
+NH25557,2025-07-06,C1218,Tamil Nadu,Tamil Nadu,Dhoti,1,870,COD,Vel Couriers,No,No
+NH25558,2025-07-06,C1245,Uttar Pradesh,Rest of India,Saree,1,4000,COD,SwiftShip,No,No
+NH25559,06-07-2025,C1038,Tamil Nadu,Tamil Nadu,Towel,6,270,UPI,SwiftShip,No,No
+NH25560,2025-07-07,C1283,Tamil Nadu,Tamil Nadu,Saree,1,3550,COD,Vel Couriers,No,No
+NH25561,2025-07-08,C1467,Telangana,Other South,Saree,2,4380,UPI,Vel Couriers,No,No
+NH25562,2025-07-09,C1087,Karnataka,Other South,Saree,1,1240,Card,SwiftShip,No,No
+NH25563,2025-07-09,C1261,Kerala,Other South,Saree,1,3410,COD,Vel Couriers,No,No
+NH25564,2025-07-10,C1398,Telangana,Other South,Towel,3,240,COD,SwiftShip,No,No
+NH25565,2025-07-10,C1179,Maharashtra,Rest of India,Saree,3,2610,UPI,SwiftShip,No,No
+NH25566,2025-07-10,C1469,Maharashtra,Rest of India,Saree,1,3100,COD,SwiftShip,No,No
+NH25567,2025-07-11,C1038,Tamil Nadu,Tamil Nadu,Bedsheet,1,800,UPI,Vel Couriers,Yes,No
+NH25568,2025-07-11,C1134,Gujarat,Rest of India,Dhoti,1,840,COD,SwiftShip,No,No
+NH25569,2025-07-11,C1072,Tamil Nadu,Tamil Nadu,Dhoti,1,510,UPI,SwiftShip,No,No
+NH25570,2025-07-11,C1343,Tamil Nadu,Tamil Nadu,Bedsheet,2,700,COD,Vel Couriers,No,No
+NH25571,2025-07-12,C1159,Tamil Nadu,Tamil Nadu,Saree,1,3460,UPI,Vel Couriers,No,No
+NH25572,2025-07-12,C1132,Tamil Nadu,Tamil Nadu,Towel,2,210,COD,Vel Couriers,Yes,No
+NH25573,2025-07-12,C1363,West Bengal,Rest of India,Saree,1,3450,Card,SwiftShip,Yes,No
+NH25574,2025-07-12,C1178,Tamil Nadu,Tamil Nadu,Saree,3,3580,COD,Vel Couriers,No,No
+NH25575,2025-07-12,C1180,Telangana,Other South,Bedsheet,1,1090,UPI,Vel Couriers,No,No
+NH25576,2025-07-13,C1469,Maharashtra,Rest of India,Saree,3,3030,UPI,SwiftShip,No,No
+NH25577,2025-07-13,C1475,West Bengal,Rest of India,Dhoti,2,860,UPI,Vel Couriers,No,No
+NH25578,2025-07-13,C1483,Tamil Nadu,Tamil Nadu,Dhoti,3,530,Card,Vel Couriers,No,No
+NH25579,2025-07-14,C1250,Gujarat,Rest of India,Saree,1,4420,UPI,SwiftShip,No,No
+NH25580,2025-07-14,C1213,Tamil Nadu,Tamil Nadu,Dhoti,1,650,COD,Vel Couriers,No,No
+NH25581,2025-07-14,C1250,Gujarat,Rest of India,Dhoti,1,690,UPI,SwiftShip,No,No
+NH25582,2025-07-15,C1265,Tamil Nadu,Tamil Nadu,Towel,5,240,upi,SwiftShip,No,Yes
+NH25583,2025-07-16,C1452,Delhi,Rest of India,Saree,2,3260,COD,SwiftShip,Yes,No
+NH25584,2025-07-17,C1388,Tamil Nadu,Tamil Nadu,Bedsheet,2,640,UPI,Vel Couriers,No,No
+NH25585,2025-07-18,C1363,West Bengal,Rest of India,Dhoti,1,740,card,SwiftShip,Yes,No
+NH25586,2025-07-18,C1132,Tamil Nadu,Tamil Nadu,Saree,1,1560,COD,Vel Couriers,No,No
+NH25587,2025-07-18,C1073,Gujarat,Rest of India,Dhoti,1,720,UPI,SwiftShip,Yes,No
+NH25588,2025-07-18,C1470,Tamil Nadu,Tamil Nadu,Bedsheet,1,1110,UPI,Vel Couriers,No,No
+NH25589,2025-07-18,C1099,West Bengal,Rest of India,Dhoti,1,680,COD,SwiftShip,No,No
+NH25590,2025-07-19,C1270,Delhi,Rest of India,Dhoti,2,590,COD,SwiftShip,Yes,No
+NH25591,2025-07-19,C1266,West Bengal,Rest of India,Towel,3,310,Card,SwiftShip,No,No
+NH25592,2025-07-19,C1310,Tamil Nadu,Tamil Nadu,Towel,5,340, Card ,Vel Couriers,No,No
+NH25593,2025-07-20,C1428,Karnataka,Other South,Bedsheet,1,730,UPI,SwiftShip,No,No
+NH25594,2025-07-20,C1220,Tamil Nadu,Tamil Nadu,Saree,1,"Rs 1,380",COD,SwiftShip,No,No
+NH25595,2025-07-20,C1073,Gujarat,Rest of India,Dhoti,2,750,COD,SwiftShip,No,No
+NH25595,2025-07-20,C1073,Gujarat,Rest of India,Dhoti,2,750,COD,SwiftShip,No,No
+NH25596,2025-07-20,C1414,Tamil Nadu,Tamil Nadu,Saree,1,2540,Card,Vel Couriers,No,No
+NH25597,2025-07-20,C1372,Andhra Pradesh,Other South,Saree,1,2470,UPI,Vel Couriers,Yes,No
+NH25598,2025-07-21,C1263,Telangana,Other South,Bedsheet,1,1050,UPI,SwiftShip,No,No
+NH25599,2025-07-21,C1376,Karnataka,Other South,Saree,1,4110,COD,Vel Couriers,No,No
+NH25600,2025-07-21,C1512,Tamil Nadu,Tamil Nadu,Saree,3,2590,UPI,Vel Couriers,No,No
+NH25601,2025-07-21,C1204,West Bengal,Rest of India,Bedsheet,2,1290,Card,SwiftShip,No,No
+NH25602,2025-07-21,C1266,West Bengal,Rest of India,Saree,1,1490,Card,SwiftShip,No,No
+NH25603,2025-07-22,C1394,Uttar Pradesh,Rest of India,Dhoti,2,760,UPI,SwiftShip,Yes,No
+NH25604,2025-07-23,C1108,Delhi,Rest of India,Saree,1,4120,COD,SwiftShip,Yes,No
+NH25605,2025-07-25,C1118,Tamil Nadu,Tamil Nadu,Bedsheet,1,910,UPI,Vel Couriers,no,Yes
+NH25606,2025-07-25,C1340,Tamil Nadu,Tamil Nadu,Towel,3,280,COD,SwiftShip,No,No
+NH25607,2025-07-25,C1279,Maharashtra,Rest of India,Saree,2,2260,COD,SwiftShip,No,No
+NH25608,2025-07-25,C1523,Tamil Nadu,Tamil Nadu,Saree,2,4240,UPI,Vel Couriers,No,No
+NH25609,2025-07-26,C1237,Andhra Pradesh,Other South,Towel,2,320, COD ,Vel Couriers,No,No
+NH25610,2025-07-27,C1045,Tamil Nadu,Tamil Nadu,Towel,5,260,UPI,Vel Couriers,Yes,No
+NH25611,2025-07-27,C1152,Kerala,Other South,Bedsheet,1,1020,COD,Vel Couriers,Yes,No
+NH25612,2025-07-27,C1529,Gujarat,Rest of India,Saree,1,2680,COD,SwiftShip,No,No
+NH25613,2025-07-28,C1217,Uttar Pradesh,Rest of India,Towel,2,Rs 280,Card,SwiftShip,No,No
+NH25614,2025-07-28,C1391,Tamil Nadu,Tamil Nadu,Saree,1,1680,COD,SwiftShip,No,No
+NH25615,2025-07-29,C1257,Tamil Nadu,Tamil Nadu, Bedsheet ,1,1260,UPI,Vel Couriers,No,No
+NH25616,2025-07-29,C1237,Andhra Pradesh,Other South,Towel,2,200,Card,SwiftShip,No,No
+NH25617,2025-07-30,C1122,Tamil Nadu,Tamil Nadu,Saree,1,2910,COD,Vel Couriers,No,No
+NH25618,2025-07-30,C1218,Tamil Nadu,Tamil Nadu,Towel,2,Rs 290,UPI,SwiftShip,Yes,No
+NH25619,2025-07-30,C1175,Tamil Nadu,Tamil Nadu,Bedsheet,1,1170,Card,Vel Couriers,Yes,No
+NH25620,2025-08-01,C1245,Uttar Pradesh,Rest of India,Saree,1,2580,COD,SwiftShip,No,No
+NH25621,2025-08-01,C1261,Kerala,Other South,Bedsheet,1,1350,Card,Vel Couriers,No,No
+NH25622,2025-08-01,C1290,Maharashtra,Rest of India,Bedsheet,1,1250,COD,SwiftShip,NO,No
+NH25623,2025-08-02,C1428,Karnataka,Other South,Saree,1,2670,UPI,SwiftShip,Yes,No
+NH25624,2025-08-02,C1132,Tamil Nadu,Tamil Nadu,Saree,1,2030,COD,Vel Couriers,No,Yes
+NH25625,2025-08-02,C1258,West Bengal,Rest of India,Saree,2,2600,UPI,SwiftShip,Yes,No
+NH25626,2025-08-03,C1066,Kerala,Other South,Bedsheet,2,640,Card,Vel Couriers,No,No
+NH25627,2025-08-03,C1087,Karnataka,Other South,Saree,1,1320,UPI,Vel Couriers,No,No
+NH25628,2025-08-03,C1198,Tamil Nadu,Tamil Nadu,Saree,2,1450, COD ,Vel Couriers,No,No
+NH25629,2025-08-04,C1279,Maharashtra,Rest of India,Bedsheet,1,860,UPI,SwiftShip,No,No
+NH25630,2025-08-04,C1121,Tamil Nadu,Tamil Nadu,Towel,2,180,COD,Vel Couriers,No,No
+NH25631,2025-08-04,C1448,Tamil Nadu,Tamil Nadu,Saree,2,2080,COD,Vel Couriers,No,No
+NH25632,2025-08-04,C1030,Tamil Nadu,Tamil Nadu,Saree,1,1220,COD,SwiftShip,No,No
+NH25633,2025-08-04,C1391,Tamil Nadu,Tamil Nadu,Saree,1,1860,COD,Vel Couriers,No,No
+NH25634,2025-08-04,C1458,Karnataka,Other South,Bedsheet,3,910,UPI,SwiftShip,No,No
+NH25635,2025-08-05,C1218,Tamil Nadu,Tamil Nadu,Saree,1,2470,COD,SwiftShip,No,Yes
+NH25636,2025-08-05,C1204,West Bengal,Rest of India,Bedsheet,2,730,UPI,SwiftShip,No,No
+NH25637,2025-08-05,C1391,Tamil Nadu,Tamil Nadu,Bedsheet,2,750,UPI,Vel Couriers,No,No
+NH25638,2025-08-06,C1154,Kerala,Other South,Dhoti,3,760,COD,SwiftShip,No,No
+NH25639,2025-08-06,C1078,Tamil Nadu,Tamil Nadu,Saree,1,1800,Card,Vel Couriers,No,Yes
+NH25640,2025-08-06,C1204,West Bengal,Rest of India,Saree,1,3100,UPI,SwiftShip,No,No
+NH25641,2025-08-06,C1183,Uttar Pradesh,Rest of India,Saree,1,2150,UPI,SwiftShip,Yes,No
+NH25642,2025-08-06,C1156,Telangana,Other South,Saree,1,3400,COD,SwiftShip,No,No
+NH25643,2025-08-07,C1469,Maharashtra,Rest of India,Saree,1,2570,COD,SwiftShip,Yes,No
+NH25644,2025-08-07,C1479,Tamil Nadu,Tamil Nadu,Saree,1,2250,COD,Vel Couriers,No,No
+NH25645,2025-08-07,C1112,Tamil Nadu,Tamil Nadu,Towel,4,160,COD,Vel Couriers,No,No
+NH25646,2025-08-09,C1338,Tamil Nadu,Tamil Nadu,Saree,1,1470,COD,Vel Couriers,No,No
+NH25647,2025-08-09,C1248,Tamil Nadu,Tamil Nadu,Towel,2,280,UPI,Vel Couriers,No,No
+NH25648,2025-08-10,C1095,Tamil Nadu,Tamil Nadu,Saree,1,3730,COD,Vel Couriers,Yes,No
+NH25649,2025-08-10,C1320,Tamil Nadu,Tamil Nadu,Bedsheet,2,1050,COD,Vel Couriers,No,No
+NH25650,2025-08-10,C1475,West Bengal,Rest of India,Saree,1,3090,UPI,SwiftShip,No,No
+NH25651,2025-08-10,C1495,Tamil Nadu,Tamil Nadu,Dhoti,1,870,UPI,Vel Couriers,No,No
+NH25652,2025-08-11,C1317,Tamil Nadu,Tamil Nadu,Bedsheet,1,830,UPI,SwiftShip,No,No
+NH25653,2025-08-11,C1428,Karnataka,Other South,Saree,1,1430,Card,SwiftShip,No,No
+NH25654,2025-08-11,C1537,Gujarat,Rest of India,Bedsheet,1,1350,COD,SwiftShip,No,No
+NH25655,2025-08-11,C1043,Tamil Nadu,Tamil Nadu,Bedsheet,1,770,COD,Vel Couriers,No,No
+NH25656,2025-08-12,C1176,Gujarat,Rest of India,Dhoti,3,540,UPI,SwiftShip,Yes,No
+NH25657,2025-08-12,C1022,Tamil Nadu,Tamil Nadu,Bedsheet,1,920,UPI,Vel Couriers,No,No
+NH25658,2025-08-12,C1324,Andhra Pradesh,Other South,Dhoti,1,490,UPI,SwiftShip,No,No
+NH25659,2025-08-12,C1250,Gujarat,Rest of India,Saree,2,2680,COD,SwiftShip,No,No
+NH25660,2025-08-12,C1200,Kerala,Other South,Bedsheet,2,1220,COD,Vel Couriers,No,No
+NH25661,2025-08-13,C1156,Telangana,Other South,Saree,1,"Rs 1,210",COD,Vel Couriers,No,No
+NH25662,2025-08-13,C1284,Telangana,Other South,Dhoti,2,680,UPI,Vel Couriers,No,No
+NH25663,2025-08-13,C1192,Gujarat,Rest of India,Bedsheet,2,1190,UPI,SwiftShip,No,No
+NH25664,14-08-2025,C1310,Tamil Nadu,Tamil Nadu,Saree,1,3100,UPI,Vel Couriers,No,No
+NH25665,2025-08-14,C1204,West Bengal,Rest of India,Saree,1,1730,UPI,SwiftShip,Yes,No
+NH25666,2025-08-14,C1473,Tamil Nadu,Tamil Nadu,Saree,2,3150,UPI,Vel Couriers,No,No
+NH25667,2025-08-14,C1022,Tamil Nadu,Tamil Nadu,Saree,1,3860,UPI,Vel Couriers,No,No
+NH25668,2025-08-14,C1265,Tamil Nadu,Tamil Nadu,Dhoti,2,790,UPI,Vel Couriers,No,No
+NH25669,2025-08-15,C1406,Tamil Nadu,Tamil Nadu,Saree,1,3330,upi,Vel Couriers,no,No
+NH25670,2025-08-15,C1129,Tamil Nadu,Tamil Nadu,Dhoti,1,520,UPI,Vel Couriers,No,No
+NH25671,2025-08-15,C1206,Kerala,Other South,Bedsheet,1,750,COD,Vel Couriers,Yes,No
+NH25672,2025-08-17,C1297,Maharashtra,Rest of India,Saree,1,3230,COD,SwiftShip,No,No
+NH25673,2025-08-17,C1528,Tamil Nadu,Tamil Nadu,Saree,3,1930,COD,Vel Couriers,No,No
+NH25674,2025-08-17,C1310,Tamil Nadu,Tamil Nadu,Dhoti,1,540,UPI,Vel Couriers,No,No
+NH25675,2025-08-17,C1278,Tamil Nadu,Tamil Nadu,Saree,2,"Rs 1,930",UPI,Vel Couriers,No,No
+NH25676,2025-08-18,C1265,Tamil Nadu,Tamil Nadu,Saree,2,3290,UPI,Vel Couriers,No,No
+NH25677,2025-08-18,C1310,Tamil Nadu,Tamil Nadu,DHOTI,2,560,UPI,SwiftShip,No,No
+NH25678,2025-08-18,C1149,Karnataka,Other South,Saree,2,3370,COD,SwiftShip,No,No
+NH25679,2025-08-18,C1529,Gujarat,Rest of India,Saree,1,3930,UPI,Vel Couriers,no,No
+NH25680,2025-08-18,C1432,Maharashtra,Rest of India,Saree,1,3550,UPI,SwiftShip,Yes,No
+NH25681,2025-08-18,C1468,Karnataka,Other South,Bedsheet,2,650,UPI,Vel Couriers,No,No
+NH25682,2025-08-18,C1050,Kerala,Other South,Towel,4,260,UPI,SwiftShip,No,No
+NH25683,2025-08-18,C1159,Tamil Nadu,Tamil Nadu,Saree,1,4460,COD,Vel Couriers,No,No
+NH25684,2025-08-19,C1430,Tamil Nadu,Tamil Nadu,Towel,4,330,UPI,Vel Couriers,No,No
+NH25685,2025-08-20,C1022,Tamil Nadu,Tamil Nadu,Dhoti,1,590,UPI,Vel Couriers,No,No
+NH25685,2025-08-20,C1022,Tamil Nadu,Tamil Nadu,Dhoti,1,590,UPI,Vel Couriers,No,No
+NH25686,2025-08-20,C1443,Tamil Nadu,Tamil Nadu,Bedsheet,1,820,COD,Vel Couriers,No,No
+NH25687,2025-08-20,C1469,Maharashtra,Rest of India,Saree,3,4430,COD,SwiftShip,No,No
+NH25688,2025-08-20,C1338,Tamil Nadu,Tamil Nadu,Dhoti,1,720,Card,SwiftShip,No,No
+NH25689,2025-08-20,C1310,Tamil Nadu,Tamil Nadu,Saree,2,2180,UPI,Vel Couriers,No,No
+NH25690,2025-08-21,C1250,Gujarat,Rest of India,Saree,1,4320,COD,SwiftShip,No,No
+NH25691,2025-08-21,C1491,Andhra Pradesh,Other South,Dhoti,1,Rs 680,UPI,SwiftShip,No,No
+NH25692,2025-08-21,C1391,Tamil Nadu,Tamil Nadu,Saree,3,1850,UPI,Vel Couriers,No,No
+NH25693,2025-08-21,C1283,Tamil Nadu,Tamil Nadu,Dhoti,1,510,COD,Vel Couriers,No,No
+NH25694,2025-08-22,C1179,Maharashtra,Rest of India,Saree,1,1590,UPI,SwiftShip,Yes,No
+NH25695,2025-08-23,C1204,West Bengal,Rest of India,Saree,1,3270,UPI,Vel Couriers,No,No
+NH25696,2025-08-23,C1236,Andhra Pradesh,Other South,Saree,1,2960,UPI,Vel Couriers,No,No
+NH25697,2025-08-23,C1449,Tamil Nadu,Tamil Nadu,Bedsheet,2,860,COD,Vel Couriers,No,No
+NH25698,2025-08-23,C1134,Gujarat,Rest of India,Saree,2,3370,UPI,SwiftShip,No,No
+NH25699,2025-08-23,C1420,Tamil Nadu,Tamil Nadu,Saree,1,4030,UPI,Vel Couriers,No,Yes
+NH25700,2025-08-23,C1112,Tamil Nadu,Tamil Nadu,Bedsheet,1,1080,COD,Vel Couriers,No,Yes
+NH25701,2025-08-24,C1383,Tamil Nadu,Tamil Nadu,Towel,3,240,cod,SwiftShip,No,No
+NH25702,2025-08-24,C1022,Tamil Nadu,Tamil Nadu,Saree,2,1460,UPI,Vel Couriers,No,No
+NH25703,2025-08-24,C1532,Tamil Nadu,Tamil Nadu,Bedsheet,3,790,Card,Vel Couriers,No,No
+NH25704,2025-08-25,C1468,Karnataka,Other South,Bedsheet,3,900,COD,Vel Couriers,No,Yes
+NH25705,2025-08-25,C1372,Andhra Pradesh,Other South,Saree,3,4020,UPI,SwiftShip,No,No
+NH25706,2025-08-26,C1141,Tamil Nadu,Tamil Nadu,Towel,4,240,UPI,SwiftShip,No,No
+NH25707,2025-08-27,C1152,Kerala,Other South,Saree,2,3160,UPI,SwiftShip,No,No
+NH25708,2025-08-27,C1415,Tamil Nadu,Tamil Nadu,Saree,1,1780,Card,Vel Couriers,No,No
+NH25709,2025-08-28,C1105,Tamil Nadu,Tamil Nadu,Bedsheet,1,1160,UPI,Vel Couriers,No,No
+NH25710,2025-08-28,C1308,Tamil Nadu,Tamil Nadu,Dhoti,1,770,COD,SwiftShip,No,No
+NH25711,2025-08-29,C1271,Tamil Nadu,Tamil Nadu,Dhoti,1,610,UPI,SwiftShip,No,No
+NH25712,2025-08-29,C1156,Telangana,Other South,Towel,4,230,UPI,Vel Couriers,No,No
+NH25713,2025-08-29,C1491,Andhra Pradesh,Other South,Saree,1,3490,COD,SwiftShip,No,No
+NH25714,2025-08-29,C1150,Tamil Nadu,Tamil Nadu,Saree,1,2530,UPI,Vel Couriers,No,Yes
+NH25715,2025-08-29,C1418,Tamil Nadu,Tamil Nadu,Towel,2,340,COD,Vel Couriers,No,No
+NH25716,2025-08-29,C1089,Tamil Nadu,Tamil Nadu,Towel,2,290,Card,Vel Couriers,No,No
+NH25717,2025-08-29,C1402,Tamil Nadu,Tamil Nadu,Saree,1,3230,UPI,Vel Couriers,No,No
+NH25718,2025-08-29,C1022,Tamil Nadu,Tamil Nadu,Towel,6,260,UPI,Vel Couriers,No,No
+NH25719,2025-08-29,C1279,Maharashtra,Rest of India,Saree,1,1560,UPI,SwiftShip,No,No
+NH25720,30-08-2025,C1398,Telangana,Other South,Dhoti,2,820,UPI,SwiftShip,No,No
+NH25721,2025-08-30,C1156,Telangana,Other South,Saree,1,3870,COD,Vel Couriers,No,No
+NH25722,2025-08-30,C1100,Tamil Nadu,Tamil Nadu,Towel,4,260,COD,Vel Couriers,No,No
+NH25723,2025-08-30,C1408,West Bengal,Rest of India,Saree,1,3640,COD,SwiftShip,No,No
+NH25724,2025-08-31,C1256,Tamil Nadu,Tamil Nadu,Saree,1,3050,COD,Vel Couriers,No,No
+NH25725,2025-08-31,C1263,Telangana,Other South,Dhoti,1,520,UPI,Vel Couriers,No,No
+NH25726,2025-09-01,C1068,Tamil Nadu,Tamil Nadu,Towel,6,320,Card,Vel Couriers ,No,No
+NH25727,2025-09-01,C1525,Delhi,Rest of India,Saree,1,1380,UPI,SwiftShip,No,No
+NH25728,2025-09-01,C1535,Delhi,Rest of India,Towel,6,220,COD,SwiftShip,No,No
+NH25729,2025-09-01,C1400,Tamil Nadu,Tamil Nadu,Bedsheet,2,690,UPI,Vel Couriers,No,No
+NH25730,2025-09-02,C1283,Tamil Nadu,Tamil Nadu,Towel,4,210,UPI,Vel Couriers,No,No
+NH25731,2025-09-02,C1349,Gujarat,Rest of India,Bedsheet,2,750,UPI,SwiftShip,Yes,No
+NH25732,2025-09-03,C1307,Tamil Nadu,Tamil Nadu,Bedsheet,1,1160,UPI,Vel Couriers,No,No
+NH25733,2025-09-03,C1396,Kerala,Other South,Bedsheet,1,1140,UPI,Vel Couriers,No,No
+NH25734,2025-09-03,C1132,Tamil Nadu,Tamil Nadu,Bedsheet,1,1290,COD,Vel Couriers,No,No
+NH25735,2025-09-04,C1522,Tamil Nadu,Tamil Nadu,Dhoti,1,640,UPI,SwiftShip,No,Yes
+NH25736,04-09-2025,C1100,Tamil Nadu,Tamil Nadu,Bedsheet,1,1130,UPI,Vel Couriers,No,No
+NH25737,2025-09-04,C1183,Uttar Pradesh,Rest of India,Bedsheet,1,1360,Card,SwiftShip,No,No
+NH25738,2025-09-04,C1517,Karnataka,Other South,Saree,1,1450,COD,SwiftShip,No,Yes
+NH25739,2025-09-05,C1228,Telangana,Other South,Saree,2,3960,COD,SwiftShip,No,No
+NH25740,2025-09-05,C1043,Tamil Nadu,Tamil Nadu,Saree,1,1690,UPI,Vel Couriers,No,No
+NH25741,2025-09-05,C1434,Uttar Pradesh,Rest of India,Saree,1,2140,UPI,SwiftShip,No,No
+NH25742,2025-09-05,C1404,Karnataka,Other South,Dhoti,2,480,COD,Vel Couriers,No,No
+NH25743,2025-09-05,C1112,Tamil Nadu,Tamil Nadu,Towel,3,340,Card,Vel Couriers,Yes,No
+NH25744,2025-09-05,C1026,Telangana,Other South,Dhoti,1,850,UPI,Vel Couriers ,No,No
+NH25745,2025-09-05,C1256,Tamil Nadu,Tamil Nadu,Saree,1,2400,UPI,Vel Couriers,No,No
+NH25746,2025-09-05,C1536,Karnataka,Other South,Saree,1,2770,UPI,SwiftShip,No,No
+NH25747,2025-09-05,C1250,Gujarat,Rest of India,Towel,6,270,COD,Vel Couriers,No,No
+NH25748,2025-09-06,C1273,Tamil Nadu,Tamil Nadu,Bedsheet,1,Rs 900,UPI,Vel Couriers,No,No
+NH25749,2025-09-06,C1218,Tamil Nadu,Tamil Nadu,Saree,1,2020,Card,Vel Couriers,No,No
+NH25750,2025-09-06,C1087,Karnataka,Other South,Bedsheet,2,890,COD,SwiftShip,no,No
+NH25751,2025-09-06,C1019,West Bengal,Rest of India,Saree,1,3100,UPI,Vel Couriers,Yes,Yes
+NH25752,2025-09-06,C1180,Telangana,Other South,Dhoti,1,640,COD,SwiftShip,No,No
+NH25753,2025-09-07,C1159,Tamil Nadu,Tamil Nadu,Saree,1,2700,UPI,Vel Couriers,No,Yes
+NH25754,2025-09-08,C1121,Tamil Nadu,Tamil Nadu,Dhoti,1,800,UPI,Vel Couriers,No,No
+NH25755,2025-09-09,C1454,Gujarat,Rest of India,Dhoti,1,790,UPI,SwiftShip,no,No
+NH25756,09-09-2025,C1529,Gujarat,Rest of India,Saree,2,2220,COD,SwiftShip,No,No
+NH25757,2025-09-09,C1222,Telangana,Other South,Saree,2,2960,COD,Vel Couriers,No,No
+NH25758,2025-09-09,C1313,Uttar Pradesh,Rest of India,Saree,1,1810,UPI,SwiftShip,No,No
+NH25759,2025-09-09,C1468,Karnataka,Other South,Bedsheet,1,1210,COD,SwiftShip,No,No
+NH25760,2025-09-10,C1156,Telangana,Other South,Dhoti,2,820,COD,Vel Couriers,No,No
+NH25761,2025-09-10,C1217,Uttar Pradesh,Rest of India,Dhoti,1,560,UPI,Vel Couriers,No,No
+NH25762,2025-09-10,C1095,Tamil Nadu,Tamil Nadu,Saree,1,3250,UPI,Vel Couriers,No,No
+NH25763,2025-09-10,C1343,Tamil Nadu,Tamil Nadu, Saree ,1,1750,UPI,Vel Couriers,No,No
+NH25764,2025-09-10,C1103,Tamil Nadu,Tamil Nadu,Bedsheet,1,1190,Card,Vel Couriers,No,No
+NH25765,2025-09-11,C1356,Tamil Nadu,Tamil Nadu,Saree,1,3210,COD,Vel Couriers,No,No
+NH25766,2025-09-11,C1221,Tamil Nadu,Tamil Nadu,Dhoti,3,670, UPI ,Vel Couriers,No,No
+NH25767,2025-09-11,C1004,Tamil Nadu,Tamil Nadu,Saree,2,1780,COD,Vel Couriers,No,No
+NH25768,2025-09-12,C1182,Uttar Pradesh,Rest of India,Saree,2,3930,COD,SwiftShip,No,No
+NH25769,2025-09-12,C1077,Tamil Nadu,Tamil Nadu,Towel,2,250,UPI,SwiftShip,No,No
+NH25770,2025-09-13,C1159,Tamil Nadu,Tamil Nadu,Saree,1,Rs 3330,COD,Vel Couriers,No,No
+NH25771,2025-09-13,C1536,Karnataka,Other South,Dhoti,1,790,COD,Vel Couriers,Yes,No
+NH25772,2025-09-13,C1074,Tamil Nadu,Tamil Nadu,Bedsheet,2,1010,Card,Vel Couriers,No,No
+NH25773,2025-09-14,C1360,Tamil Nadu,Tamil Nadu,Dhoti,2,Rs 700,UPI,SwiftShip,No,No
+NH25774,2025-09-14,C1217,Uttar Pradesh,Rest of India,Bedsheet,1,600, Card ,Vel Couriers,Yes,No
+NH25775,2025-09-14,C1141,Tamil Nadu,Tamil Nadu,Bedsheet,1,1000,COD,Vel Couriers,No,No
+NH25776,2025-09-14,C1492,Tamil Nadu,Tamil Nadu,Bedsheet,2,1280,UPI,Vel Couriers,No,No
+NH25777,2025-09-14,C1303,Tamil Nadu,Tamil Nadu,Towel,2,240,COD,SwiftShip,No,No
+NH25778,2025-09-15,C1271,Tamil Nadu,Tamil Nadu,Saree,1,"Rs 4,030",UPI,Vel Couriers,No,No
+NH25779,2025-09-15,C1033,Tamil Nadu,Tamil Nadu,Bedsheet,1,1290,upi,Vel Couriers,No,No
+NH25780,2025-09-15,C1043,Tamil Nadu,Tamil Nadu,Dhoti,1,490,COD,SwiftShip,No,Yes
+NH25781,2025-09-15,C1057,Andhra Pradesh,Other South,Dhoti,1,700,COD,SwiftShip,No,No
+NH25782,2025-09-16,C1476,Gujarat,Rest of India,Dhoti,1,730,COD,SwiftShip,No,No
+NH25783,2025-09-16,C1159,Tamil Nadu,Tamil Nadu,Bedsheet,1,780,Card,Vel Couriers,No,No
+NH25784,2025-09-17,C1504,Tamil Nadu,Tamil Nadu,Bedsheet,1,1040,COD,Vel Couriers,No,No
+NH25785,2025-09-18,C1340,Tamil Nadu,Tamil Nadu,Towel,5,290,UPI,Vel Couriers,No,No
+NH25786,2025-09-19,C1022,Tamil Nadu,Tamil Nadu,Saree,1,2230,UPI,Vel Couriers,No,No
+NH25787,2025-09-19,C1131,Tamil Nadu,Tamil Nadu,Bedsheet,1,1330,COD,Vel Couriers,No,No
+NH25788,2025-09-19,C1218,Tamil Nadu,Tamil Nadu,Saree,1,2990,UPI,Vel Couriers,No,No
+NH25789,2025-09-20,C1133,Tamil Nadu,Tamil Nadu,Saree,1,2410,UPI,Vel Couriers,NO,No
+NH25790,2025-09-20,C1014,Maharashtra,Rest of India,Saree,2,Rs 1210,COD,SwiftShip,No,Yes
+NH25791,2025-09-21,C1483,Tamil Nadu,Tamil Nadu,Dhoti,1,730,UPI,SwiftShip,No,No
+NH25792,2025-09-21,C1146,Uttar Pradesh,Rest of India,Saree,1,1630,UPI,SwiftShip,No,No
+NH25793,2025-09-21,C1432,Maharashtra,Rest of India,Saree,2,4090,COD,Vel Couriers,No,No
+NH25794,2025-09-21,C1258,West Bengal,Rest of India,Dhoti,3,570,COD,SwiftShip,No,No
+NH25795,2025-09-21,C1468,Karnataka,Other South,Saree,1,"Rs 2,180",UPI,SwiftShip,No,No
+NH25796,2025-09-22,C1089,Tamil Nadu,Tamil Nadu,Saree,1,3850,COD,Vel Couriers,No,No
+NH25797,2025-09-22,C1149,Karnataka,Other South,Saree,1,4150,COD,SwiftShip,No,No
+NH25798,2025-09-22,C1466,Tamil Nadu,Tamil Nadu,Towel,2,280,Card,Vel Couriers,No,No
+NH25799,2025-09-22,C1071,Tamil Nadu,Tamil Nadu,Bedsheet,1,650,UPI,Vel Couriers,No,No
+NH25800,2025-09-22,C1202,Tamil Nadu,Tamil Nadu,Saree,1,1840,UPI,Vel Couriers,No,No
+NH25801,2025-09-22,C1061,Maharashtra,Rest of India,Dhoti,1,450,UPI,SwiftShip ,No,No
+NH25802,2025-09-24,C1149,Karnataka,Other South,Dhoti,2,790,UPI,Vel Couriers,No,No
+NH25803,2025-09-24,C1188,Karnataka,Other South,Saree,1,3720,COD,SwiftShip,No,No
+NH25804,2025-09-24,C1437,Gujarat,Rest of India,Saree,1,4090,UPI,SwiftShip,No,No
+NH25805,2025-09-25,C1230,Tamil Nadu,Tamil Nadu,Saree,1,2250,UPI,Vel Couriers,No,No
+NH25806,2025-09-25,C1077,Tamil Nadu,Tamil Nadu,Towel,2,320,COD,Vel Couriers,No,No
+NH25806,2025-09-25,C1077,Tamil Nadu,Tamil Nadu,Towel,2,320,COD,Vel Couriers,No,No
+NH25807,2025-09-26,C1529,Gujarat,Rest of India,saree,1,1410,UPI,Vel Couriers,Yes,No
+NH25808,2025-09-26,C1095,Tamil Nadu,Tamil Nadu,Bedsheet,1,1080,COD,Vel Couriers,No,No
+NH25809,2025-09-26,C1446,Tamil Nadu,Tamil Nadu,Bedsheet,1,1090,UPI,Vel Couriers,No,No
+NH25810,2025-09-27,C1454,Gujarat,Rest of India,Saree,1,4040,UPI,SwiftShip,No,No
+NH25811,2025-09-27,C1144,Andhra Pradesh,Other South,Dhoti,2,660,COD,SwiftShip,No,No
+NH25812,2025-09-28,C1290,Maharashtra,Rest of India,Towel,4,160,COD,SwiftShip,Yes,No
+NH25813,2025-09-28,C1408,West Bengal,Rest of India,Towel,3,200,UPI,SwiftShip,Yes,No
+NH25814,2025-09-28,C1072,Tamil Nadu,Tamil Nadu,Saree,1,2120,UPI,Vel Couriers,No,No
+NH25815,2025-09-28,C1252,Karnataka,Other South,Saree,1,3940,UPI,SwiftShip,No,No
+NH25816,2025-09-29,C1491,Andhra Pradesh,Other South,Saree,1,3520,UPI,Vel Couriers,No,No
+NH25817,2025-09-29,C1208,Tamil Nadu,Tamil Nadu,Towel,4,160,UPI,Vel Couriers,No,No
+NH25818,2025-09-30,C1096,Tamil Nadu,Tamil Nadu,Towel,4,300,COD,Vel Couriers,No,No
+NH25819,2025-09-30,C1529,Gujarat,Rest of India,Saree,1,3610,Card,SwiftShip,No,No
+NH25820,2025-09-30,C1096,Tamil Nadu,Tamil Nadu,Saree,1,4390,COD,Vel Couriers,No,No
+NH25821,2025-09-30,C1469,Maharashtra,Rest of India,Saree,1,3860,UPI,SwiftShip,No,No
+NH25822,2025-09-30,C1016,Tamil Nadu,Tamil Nadu,Saree,2,2380,COD,Vel Couriers,No,No
+NH25823,2025-09-30,C1356,Tamil Nadu,Tamil Nadu,Saree,1,2690,UPI,Vel Couriers,No,No
+NH25824,2025-09-30,C1218,Tamil Nadu,Tamil Nadu,Dhoti,1,Rs 600,UPI,Vel Couriers,No,No
+NH25825,2025-10-01,C1449,Tamil Nadu,Tamil Nadu,Dhoti,1,720,UPI,Vel Couriers,No,No
+NH25826,2025-10-01,C1096,Tamil Nadu,Tamil Nadu,Saree,1,3610,COD,Vel Couriers,No,No
+NH25827,2025-10-01,C1029,Tamil Nadu,Tamil Nadu,Dhoti,2,780,UPI,Vel Couriers,No,No
+NH25828,2025-10-01,C1408,West Bengal,Rest of India,Bedsheet,1,630,COD,SwiftShip,No,Yes
+NH25829,2025-10-01,C1230,Tamil Nadu,Tamil Nadu,Saree,3,Rs 4010,Card,SwiftShip,No,Yes
+NH25830,2025-10-01,C1493,Andhra Pradesh,Other South,Saree,1,1530,UPI,Vel Couriers,Yes,No
+NH25831,2025-10-02,C1513,Tamil Nadu,Tamil Nadu,Saree,2,"Rs 2,380",UPI,Vel Couriers,No,No
+NH25832,2025-10-02,C1430,Tamil Nadu,Tamil Nadu,Saree,2,1560,UPI,SwiftShip,Yes,No
+NH25833,2025-10-02,C1468,Karnataka,Other South,Saree,1,3740,COD,Vel Couriers,no,No
+NH25834,2025-10-02,C1312,Tamil Nadu,Tamil Nadu,Bedsheet,2,820,UPI,Vel Couriers,No,No
+NH25835,2025-10-02,C1331,Kerala,Other South,Saree,1,3740,Card,SwiftShip,No,No
+NH25836,2025-10-03,C1115,Tamil Nadu,Tamil Nadu,Bedsheet,2,1220,UPI,Vel Couriers,No,No
+NH25837,2025-10-03,C1524,Kerala,Other South,Dhoti,2,650,COD,Vel Couriers,No,No
+NH25838,2025-10-03,C1152,Kerala,Other South,Saree,2,3260,upi,Vel Couriers,No,No
+NH25839,2025-10-03,C1372,Andhra Pradesh,Other South,Dhoti,1,640,UPI,Vel Couriers,No,Yes
+NH25840,2025-10-03,C1534,Tamil Nadu,Tamil Nadu,Towel,5,290,UPI,Vel Couriers,No,No
+NH25841,2025-10-04,C1295,Telangana,Other South,Saree,2,2270,COD,SwiftShip ,No,No
+NH25842,2025-10-04,C1449,Tamil Nadu,Tamil Nadu,Saree,1,3370,UPI,Vel Couriers,No,No
+NH25843,2025-10-04,C1336,Tamil Nadu,Tamil Nadu,SAREE,2,1960,UPI,Vel Couriers,No,No
+NH25844,2025-10-05,C1308,Tamil Nadu,Tamil Nadu,SAREE,2,3990,UPI,Vel Couriers,No,No
+NH25845,2025-10-05,C1061,Maharashtra,Rest of India,Saree,1,2890,UPI,SwiftShip,No,No
+NH25846,2025-10-05,C1487,Telangana,Other South,Bedsheet,1,630,UPI,Vel Couriers,No,No
+NH25847,2025-10-05,C1139,West Bengal,Rest of India,Saree,1,4340,UPI,SwiftShip,No,No
+NH25848,2025-10-06,C1190,Tamil Nadu,Tamil Nadu,Saree,1,3590,UPI,Vel Couriers,No,No
+NH25849,2025-10-06,C1139,West Bengal,Rest of India,Towel,6,300,COD,Vel Couriers,No,No
+NH25850,2025-10-06,C1250,Gujarat,Rest of India,Saree,1,1800,COD,SwiftShip,No,No
+NH25851,2025-10-06,C1198,Tamil Nadu,Tamil Nadu,Bedsheet,1,660,UPI,Vel Couriers,No,No
+NH25852,2025-10-06,C1507,Kerala,Other South,Saree,1,3770,UPI,Vel Couriers,No,No
+NH25853,2025-10-07,C1537,Gujarat,Rest of India,Saree,3,2990,COD,Vel Couriers,No,No
+NH25854,2025-10-07,C1201,Tamil Nadu,Tamil Nadu,Dhoti,1,640,COD,SwiftShip,No,No
+NH25855,2025-10-07,C1150,Tamil Nadu,Tamil Nadu,Dhoti,1,540,UPI,Vel Couriers,No,No
+NH25856,2025-10-07,C1086,Tamil Nadu,Tamil Nadu,Saree,2,Rs 4050,UPI,Vel Couriers,No,No
+NH25857,2025-10-08,C1458,Karnataka,Other South,Saree,1,4340,UPI,SwiftShip,Yes,No
+NH25858,2025-10-08,C1217,Uttar Pradesh,Rest of India,Dhoti,1,560,UPI,SwiftShip,No,No
+NH25859,2025-10-09,C1468,Karnataka,Other South,Towel,5,220,UPI,Vel Couriers,Yes,No
+NH25860,2025-10-09,C1075,Tamil Nadu,Tamil Nadu,Saree,1,2170,upi,Vel Couriers,No,No
+NH25861,2025-10-09,C1103,Tamil Nadu,Tamil Nadu,Dhoti,1,550,COD,Vel Couriers,No,No
+NH25862,09-10-2025,C1529,Gujarat,Rest of India,Towel,2,230,COD,SwiftShip,Yes,Yes
+NH25863,2025-10-09,C1531,Maharashtra,Rest of India,Saree,2,1310,UPI,SwiftShip,Yes,No
+NH25864,2025-10-09,C1087,Karnataka,Other South,Saree,1,1440,UPI,SwiftShip,No,No
+NH25865,2025-10-09,C1418,Tamil Nadu,Tamil Nadu,Saree,1,Rs 3250,Card,Vel Couriers,No,No
+NH25866,2025-10-10,C1132,Tamil Nadu,Tamil Nadu,saree,1,3160,Card,Vel Couriers,Yes,No
+NH25867,2025-10-10,C1149,Karnataka,Other South,Towel,5,280,UPI,Vel Couriers,No,No
+NH25868,2025-10-10,C1361,Delhi,Rest of India,Towel,5,330,UPI,SwiftShip,No,No
+NH25869,2025-10-10,C1295,Telangana,Other South,Saree,1,3450,COD,SwiftShip,No,No
+NH25870,2025-10-10,C1156,Telangana,Other South,Towel,4,180,Card,SwiftShip,No,No
+NH25871,2025-10-10,C1290,Maharashtra,Rest of India,Saree,2,3980,cod,SwiftShip,No,No
+NH25872,2025-10-10,C1458,Karnataka,Other South,Towel,3,320,COD,SwiftShip,No,No
+NH25873,2025-10-10,C1131,Tamil Nadu,Tamil Nadu,Saree,1,3360,UPI,Vel Couriers,No,Yes
+NH25874,2025-10-11,C1455,Tamil Nadu,Tamil Nadu,Bedsheet,1,750,UPI,Vel Couriers,No,No
+NH25875,2025-10-11,C1464,Tamil Nadu,Tamil Nadu,Towel,4,230,UPI,Vel Couriers,No,No
+NH25876,2025-10-11,C1290,Maharashtra,Rest of India,Saree,1,2380,COD,SwiftShip,Yes,No
+NH25877,2025-10-11,C1253,West Bengal,Rest of India,Towel,3,250,UPI,SwiftShip,No,No
+NH25878,2025-10-11,C1434,Uttar Pradesh,Rest of India,Bedsheet,3,1220,Card,SwiftShip,No,No
+NH25879,2025-10-11,C1430,Tamil Nadu,Tamil Nadu,Saree,1,2270,COD,Vel Couriers,no,No
+NH25880,2025-10-11,C1228,Telangana,Other South,Saree,1,3170,UPI,SwiftShip,No,No
+NH25881,2025-10-12,C1468,Karnataka,Other South,Bedsheet,1,940,UPI,Vel Couriers,No,No
+NH25882,2025-10-12,C1376,Karnataka,Other South,Bedsheet,1,1200,COD,SwiftShip,No,No
+NH25883,2025-10-12,C1044,Uttar Pradesh,Rest of India,Bedsheet,1,1010,UPI,SwiftShip,No,No
+NH25884,2025-10-12,C1237,Andhra Pradesh,Other South,Bedsheet,1,1340,Card,Vel Couriers,No,No
+NH25885,2025-10-12,C1297,Maharashtra,Rest of India,Saree,1,2710,Card,SwiftShip,No,Yes
+NH25886,2025-10-13,C1159,Tamil Nadu,Tamil Nadu,Saree,1,4110,UPI,Vel Couriers,No,No
+NH25887,2025-10-13,C1402,Tamil Nadu,Tamil Nadu,Dhoti,1,470,UPI,Vel Couriers,No,No
+NH25888,2025-10-13,C1103,Tamil Nadu,Tamil Nadu,Saree,1,3260,UPI,Vel Couriers,No,No
+NH25889,2025-10-13,C1198,Tamil Nadu,Tamil Nadu,Saree,1,3400,COD,Vel Couriers,No,No
+NH25890,2025-10-13,C1112,Tamil Nadu,Tamil Nadu,Saree,3,2470,UPI,Vel Couriers,No,No
+NH25891,2025-10-13,C1464,Tamil Nadu,Tamil Nadu,Saree,1,1990,COD,Vel Couriers,No,No
+NH25892,2025-10-14,C1183,Uttar Pradesh,Rest of India,Saree,1,3550,Card,Vel Couriers,Yes,No
+NH25893,2025-10-14,C1284,Telangana,Other South,Towel,2,180,COD,SwiftShip,No,No
+NH25894,2025-10-14,C1102,Tamil Nadu,Tamil Nadu,Dhoti,1,480,Card,Vel Couriers,Yes,No
+NH25895,2025-10-14,C1469,Maharashtra,Rest of India,Bedsheet,2,690,COD,Vel Couriers,No,No
+NH25896,2025-10-15,C1201,Tamil Nadu,Tamil Nadu,Dhoti,2,480,UPI,Vel Couriers,No,No
+NH25897,2025-10-15,C1523,Tamil Nadu,Tamil Nadu,Towel,5,210, UPI ,Vel Couriers,No,No
+NH25898,2025-10-15,C1156,Telangana,Other South,Bedsheet,1,1000,COD,Vel Couriers,No,Yes
+NH25899,2025-10-15,C1331,Kerala,Other South,Saree,1,1500,UPI,SwiftShip,No,No
+NH25900,15-10-2025,C1333,Andhra Pradesh,Other South,Bedsheet,1,1380,COD,Vel Couriers,No,No
+NH25901,2025-10-16,C1087,Karnataka,Other South,Bedsheet,1,930,COD,SwiftShip,No,Yes
+NH25902,2025-10-16,C1159,Tamil Nadu,Tamil Nadu,Bedsheet,3,1380,UPI,Vel Couriers,Yes,No
+NH25903,2025-10-16,C1529,Gujarat,Rest of India,Dhoti,1,720,Card,Vel Couriers,No,No
+NH25904,2025-10-16,C1346,Karnataka,Other South,Bedsheet,1,820,UPI,Vel Couriers,No,No
+NH25905,2025-10-17,C1063,Tamil Nadu,Tamil Nadu,Dhoti,1,790,UPI,Vel Couriers,No,No
+NH25906,2025-10-17,C1336,Tamil Nadu,Tamil Nadu,Saree,1,4250,UPI,Vel Couriers,NO,Yes
+NH25907,2025-10-17,C1483,Tamil Nadu,Tamil Nadu,Saree,1,3850,COD,Vel Couriers,No,No
+NH25908,2025-10-17,C1112,Tamil Nadu,Tamil Nadu,Saree,1,4040,Card,Vel Couriers,No,Yes
+NH25909,2025-10-17,C1228,Telangana,Other South,Saree,1,3920,UPI,Vel Couriers,no,No
+NH25910,2025-10-17,C1224,Tamil Nadu,Tamil Nadu,Saree,1,2240,UPI,Vel Couriers,No,Yes
+NH25911,2025-10-18,C1152,Kerala,Other South,Bedsheet,2,1300,UPI,SwiftShip,No,No
+NH25912,2025-10-18,C1408,West Bengal,Rest of India,Dhoti,1,840,UPI,SwiftShip,No,No
+NH25913,2025-10-18,C1349,Gujarat,Rest of India,TOWEL,6,330,UPI,Vel Couriers,No,No
+NH25914,2025-10-18,C1331,Kerala,Other South,Dhoti,1,840,Card,SwiftShip,No,No
+NH25915,2025-10-19,C1517,Karnataka,Other South,Dhoti,1,530,COD,SwiftShip,No,No
+NH25916,2025-10-19,C1096,Tamil Nadu,Tamil Nadu,Bedsheet,1,1360,Card,Vel Couriers,No,No
+NH25917,2025-10-19,C1469,Maharashtra,Rest of India,Bedsheet,1,620,COD,SwiftShip,No,No
+NH25918,2025-10-19,C1483,Tamil Nadu,Tamil Nadu,Saree,1,3350,COD,Vel Couriers,Yes,No
+NH25919,2025-10-19,C1178,Tamil Nadu,Tamil Nadu,Dhoti,2,760,UPI,Vel Couriers,NO,No
+NH25919,2025-10-19,C1178,Tamil Nadu,Tamil Nadu,Dhoti,2,760,UPI,Vel Couriers,NO,No
+NH25920,2025-10-19,C1469,Maharashtra,Rest of India,Dhoti,1,550,COD,Vel Couriers,Yes,No
+NH25921,2025-10-19,C1204,West Bengal,Rest of India,Dhoti,1,760,Card,SwiftShip,No,No
+NH25922,2025-10-20,C1135,Delhi,Rest of India,Saree,1,3530,COD,SwiftShip,No,No
+NH25923,2025-10-21,C1243,Gujarat,Rest of India,Towel,5,300,Card,Vel Couriers,No,No
+NH25924,2025-10-21,C1375,Gujarat,Rest of India,Towel,6,310,Card,SwiftShip,Yes,No
+NH25925,2025-10-21,C1022,Tamil Nadu,Tamil Nadu,Saree,1,4480,UPI,Vel Couriers,NO,No
+NH25926,2025-10-21,C1300,Andhra Pradesh,Other South,Bedsheet,2,1170,Card,SwiftShip,No,No
+NH25927,2025-10-22,C1430,Tamil Nadu,Tamil Nadu,Saree,1,1990,Card,Vel Couriers,No,Yes
+NH25928,2025-10-22,C1428,Karnataka,Other South,Dhoti,1,710,UPI,Vel Couriers,Yes,No
+NH25929,2025-10-22,C1228,Telangana,Other South,Dhoti,1,Rs 460,UPI,Vel Couriers,No,No
+NH25930,2025-10-22,C1317,Tamil Nadu,Tamil Nadu,Dhoti,1,700,UPI,Vel Couriers,No,No
+NH25931,2025-10-22,C1010,Gujarat,Rest of India,Saree,2,3330,UPI,SwiftShip,No,No
+NH25932,2025-10-22,C1468,Karnataka,Other South,Saree,1,1740,UPI,Vel Couriers,No,No
+NH25933,2025-10-23,C1192,Gujarat,Rest of India,Towel,2,220,COD,SwiftShip,Yes,No
+NH25934,2025-10-23,C1358,Tamil Nadu,Tamil Nadu,Bedsheet,1,1320,COD,Vel Couriers,No,No
+NH25935,2025-10-23,C1469,Maharashtra,Rest of India,Saree,2,4130,COD,SwiftShip,No,No
+NH25936,24-10-2025,C1043,Tamil Nadu,Tamil Nadu,Saree,1,3550,COD,Vel Couriers,No,No
+NH25937,2025-10-24,C1121,Tamil Nadu,Tamil Nadu,Saree,1,2690,UPI,Vel Couriers,No,No
+NH25938,2025-10-24,C1204,West Bengal,Rest of India,Dhoti,2,560,COD,SwiftShip,No,No
+NH25939,2025-10-25,C1284,Telangana,Other South,Saree,2,2990,UPI,SwiftShip,No,No
+NH25940,2025-10-25,C1022,Tamil Nadu,Tamil Nadu,Bedsheet,2,750,UPI,Vel Couriers,No,No
+NH25941,2025-10-25,C1179,Maharashtra,Rest of India,Saree,1,3120,UPI,SwiftShip,No,No
+NH25942,2025-10-25,C1507,Kerala,Other South,Dhoti,1,580,COD,SwiftShip,No,No
+NH25943,2025-10-25,C1441,Tamil Nadu,Tamil Nadu,Bedsheet,2,660,COD,Vel Couriers,No,No
+NH25944,2025-10-26,C1491,Andhra Pradesh,Other South,Saree,1,2300,UPI,SwiftShip,No,No
+NH25945,2025-10-26,C1073,Gujarat,Rest of India,Towel,2,240,COD,SwiftShip,Yes,No
+NH25946,2025-10-26,C1073,Gujarat,Rest of India,Bedsheet,1,650,UPI,SwiftShip,No,No
+NH25947,2025-10-26,C1439,Tamil Nadu,Tamil Nadu,Saree,1,4330,UPI,Vel Couriers,No,No
+NH25948,2025-10-26,C1363,West Bengal,Rest of India,Saree,1,2730,UPI,SwiftShip,No,No
+NH25949,2025-10-26,C1431,Gujarat,Rest of India,Dhoti,1,860,UPI,SwiftShip,No,No
+NH25950,2025-10-26,C1022,Tamil Nadu,Tamil Nadu,Bedsheet,3,770,UPI,Vel Couriers,No,No
+NH25951,2025-10-26,C1465,Tamil Nadu,Tamil Nadu,Bedsheet,1,860,UPI,Vel Couriers,No,No
+NH25952,2025-10-26,C1264,Tamil Nadu,Tamil Nadu,Bedsheet,1,1380,UPI,Vel Couriers,No,No
+NH25953,2025-10-26,C1228,Telangana,Other South,Saree,1,2940,UPI,SwiftShip,No,No
+NH25954,2025-10-27,C1112,Tamil Nadu,Tamil Nadu,Saree,3,1560,UPI,Vel Couriers,Yes,No
+NH25955,2025-10-27,C1228,Telangana,Other South,Saree,1,1870,COD,Vel Couriers,No,No
+NH25956,2025-10-27,C1087,Karnataka,Other South,Dhoti,1,470,UPI,SwiftShip,No,No
+NH25957,2025-10-27,C1087,Karnataka,Other South,Towel,5,200,UPI,SwiftShip,No,No
+NH25958,2025-10-28,C1012,Uttar Pradesh,Rest of India,Saree,1,1610,COD,SwiftShip,No,No
+NH25959,2025-10-28,C1524,Kerala,Other South,Towel,5,190,Card,SwiftShip,No,No
+NH25960,2025-10-28,C1197,Gujarat,Rest of India,Towel,6,280,Card,SwiftShip,Yes,No
+NH25961,2025-10-28,C1479,Tamil Nadu,Tamil Nadu,Saree,1,4400,UPI,Vel Couriers,No,No
+NH25962,2025-10-29,C1513,Tamil Nadu,Tamil Nadu,Saree,1,2020,COD,Vel Couriers,No,No
+NH25963,2025-10-29,C1320,Tamil Nadu,Tamil Nadu,Towel,2,220,COD,SwiftShip,No,Yes
+NH25964,2025-10-29,C1297,Maharashtra,Rest of India,Dhoti,2,770,COD,SwiftShip,No,No
+NH25965,2025-10-29,C1198,Tamil Nadu,Tamil Nadu,Saree,2,2320,COD,Vel Couriers,No,No
+NH25966,2025-10-29,C1266,West Bengal,Rest of India,Saree,1,2470,UPI,SwiftShip,No,No
+NH25967,2025-10-30,C1183,Uttar Pradesh,Rest of India,Saree,1,4250,UPI,Vel Couriers,No,No
+NH25968,2025-10-30,C1128,Tamil Nadu,Tamil Nadu,Saree,1,4300,UPI,SwiftShip,No,No
+NH25969,2025-10-30,C1051,Telangana,Other South,Saree,1,1990,Card,SwiftShip,No,Yes
+NH25970,2025-10-30,C1243,Gujarat,Rest of India,Saree,1,3900,COD,SwiftShip,No,No
+NH25971,2025-10-30,C1009,Delhi,Rest of India,Towel,2,260,COD,SwiftShip,Yes,No
+NH25972,2025-10-30,C1372,Andhra Pradesh,Other South,Saree,1,"Rs 4,220",UPI,SwiftShip,No,No
+NH25973,2025-10-30,C1112,Tamil Nadu,Tamil Nadu,SAREE,1,2050,COD,Vel Couriers,No,No
+NH25974,2025-11-01,C1118,Tamil Nadu,Tamil Nadu,Saree,2,1250,UPI,Vel Couriers,No,No
+NH25975,2025-11-01,C1271,Tamil Nadu,Tamil Nadu,Saree,1,4230,UPI,Vel Couriers,No,No
+NH25976,2025-11-01,C1043,Tamil Nadu,Tamil Nadu, Towel ,3,150,COD,Vel Couriers,No,No
+NH25977,2025-11-01,C1331,Kerala,Other South,Saree,1,3660,UPI,SwiftShip,No,No
+NH25978,2025-11-02,C1166,Telangana,Other South,Saree,1,2030,COD,SwiftShip,No,No
+NH25979,2025-11-02,C1264,Tamil Nadu,Tamil Nadu,Saree,1,1420,UPI,Vel Couriers,Yes,No
+NH25980,2025-11-02,C1183,Uttar Pradesh,Rest of India,Dhoti,1,600,COD,Vel Couriers,No,No
+NH25981,2025-11-02,C1253,West Bengal,Rest of India,Saree,2,2170,UPI,SwiftShip,No,No
+NH25982,2025-11-02,C1493,Andhra Pradesh,Other South,Towel,2,230,UPI,Vel Couriers,No,No
+NH25983,02-11-2025,C1529,Gujarat,Rest of India,Dhoti,1,650,COD,SwiftShip,No,No
+NH25984,2025-11-03,C1212,Karnataka,Other South,Towel,5,150,COD,SwiftShip,No,No
+NH25985,2025-11-03,C1468,Karnataka,Other South,Saree,2,4320,COD,Vel Couriers,No,No
+NH25986,2025-11-04,C1132,Tamil Nadu,Tamil Nadu,Dhoti,3,530,COD,Vel Couriers,no,Yes
+NH25987,2025-11-04,C1230,Tamil Nadu,Tamil Nadu,Saree,1,1220,COD,Vel Couriers,NO,No
+NH25988,2025-11-05,C1486,Telangana,Other South,Dhoti,1,900, UPI ,SwiftShip,No,No
+NH25989,2025-11-05,C1192,Gujarat,Rest of India,Towel,5,290,UPI,SwiftShip,No,No
+NH25990,2025-11-06,C1139,West Bengal,Rest of India,Bedsheet,2,1120,UPI,SwiftShip,Yes,No
+NH25991,2025-11-06,C1218,Tamil Nadu,Tamil Nadu,Saree,2,2360,UPI,Vel Couriers,No,No
+NH25992,2025-11-06,C1131,Tamil Nadu,Tamil Nadu,Saree,1,2030,UPI,Vel Couriers,No,No
+NH25993,2025-11-07,C1112,Tamil Nadu,Tamil Nadu,Dhoti,1,650,UPI,Vel Couriers,No,No
+NH25994,2025-11-07,C1156,Telangana,Other South,Saree,1,2200,Card,Vel Couriers ,No,No
+NH25995,2025-11-07,C1477,Tamil Nadu,Tamil Nadu,Saree,2,4330,COD,SwiftShip,No,No
+NH25996,2025-11-07,C1258,West Bengal,Rest of India,Dhoti,1,760,UPI,SwiftShip,Yes,No
+NH25997,2025-11-07,C1456,Tamil Nadu,Tamil Nadu,Towel,6,240,UPI,SwiftShip,No,No
+NH25998,2025-11-08,C1336,Tamil Nadu,Tamil Nadu,Saree,1,1910,UPI,Vel Couriers,No,No
+NH25999,2025-11-08,C1394,Uttar Pradesh,Rest of India,Bedsheet,1,750,COD,SwiftShip,No,No
+NH26000,2025-11-08,C1056,Uttar Pradesh,Rest of India,Dhoti,2,480,COD,Vel Couriers,No,Yes
+NH26001,2025-11-08,C1290,Maharashtra,Rest of India,Dhoti,1,820,UPI,Vel Couriers,Yes,No
+NH26002,2025-11-08,C1171,Gujarat,Rest of India,Saree,2,1840,COD,SwiftShip,No,No
+NH26003,2025-11-09,C1319,Tamil Nadu,Tamil Nadu,Towel,4,160,UPI,Vel Couriers,No,No
+NH26004,2025-11-09,C1265,Tamil Nadu,Tamil Nadu,Saree,2,1670,UPI,Vel Couriers,No,No
+NH26005,2025-11-09,C1133,Tamil Nadu,Tamil Nadu,Saree,1,1570,UPI,Vel Couriers,No,No
+NH26006,2025-11-09,C1115,Tamil Nadu,Tamil Nadu,Saree,1,1480,Card,Vel Couriers,No,No
+NH26007,2025-11-10,C1253,West Bengal,Rest of India,Saree,1,4330,COD,SwiftShip,No,Yes
+NH26008,2025-11-10,C1347,Tamil Nadu,Tamil Nadu,Saree,1,2640,Card,Vel Couriers,No,No
+NH26009,2025-11-10,C1402,Tamil Nadu,Tamil Nadu,Dhoti,1,510,UPI,Vel Couriers,No,No
+NH26010,2025-11-10,C1237,Andhra Pradesh,Other South,Saree,1,3670,UPI,Vel Couriers,No,No
+NH26011,2025-11-11,C1073,Gujarat,Rest of India,Saree,1,1550,UPI,SwiftShip,No,No
+NH26012,2025-11-11,C1529,Gujarat,Rest of India,Dhoti,1,740,UPI,SwiftShip,No,No
+NH26013,2025-11-11,C1004,Tamil Nadu,Tamil Nadu,Towel,3,330,COD,Vel Couriers,No,No
+NH26014,2025-11-11,C1254,Karnataka,Other South,Saree,2,3300,UPI,Vel Couriers,No,No
+NH26015,2025-11-11,C1031,Maharashtra,Rest of India,Saree,2,3060,COD,SwiftShip,Yes,No
+NH26016,2025-11-12,C1149,Karnataka,Other South,Dhoti,1,740,COD,Vel Couriers,No,No
+NH26017,2025-11-12,C1252,Karnataka,Other South,Saree,1,2130,UPI,SwiftShip,No,No
+NH26018,2025-11-12,C1022,Tamil Nadu,Tamil Nadu,Saree,1,2850,COD,Vel Couriers,Yes,No
+NH26019,2025-11-12,C1218,Tamil Nadu,Tamil Nadu,Bedsheet,3,900,UPI,Vel Couriers,No,No
+NH26020,2025-11-12,C1367,Maharashtra,Rest of India,Saree,3,1950,UPI,SwiftShip,No,No
+NH26021,2025-11-13,C1372,Andhra Pradesh,Other South,Towel,5,210,UPI,SwiftShip,No,No
+NH26022,2025-11-13,C1279,Maharashtra,Rest of India,Dhoti,2,610,UPI,SwiftShip,No,No
+NH26023,2025-11-13,C1355,Karnataka,Other South,Saree,1,3900,Card,SwiftShip,No,No
+NH26024,2025-11-14,C1310,Tamil Nadu,Tamil Nadu,Bedsheet,1,810,UPI,Vel Couriers,No,No
+NH26025,2025-11-14,C1513,Tamil Nadu,Tamil Nadu,Saree,1,2600,COD,Vel Couriers,No,No
+NH26026,2025-11-14,C1470,Tamil Nadu,Tamil Nadu,Saree,3,3980,UPI,Vel Couriers,No,No
+NH26027,2025-11-14,C1434,Uttar Pradesh,Rest of India,Saree,2,4370,UPI,SwiftShip,Yes,No
+NH26028,2025-11-14,C1483,Tamil Nadu,Tamil Nadu,Saree,1,2480,COD,Vel Couriers,Yes,No
+NH26029,2025-11-15,C1337,Delhi,Rest of India, Dhoti ,1,760,COD,SwiftShip,No,No
+NH26030,2025-11-15,C1532,Tamil Nadu,Tamil Nadu,Bedsheet,3,790,UPI,Vel Couriers,No,No
+NH26031,2025-11-15,C1232,Telangana,Other South,Saree,1,2630,COD,SwiftShip,No,No
+NH26032,2025-11-15,C1465,Tamil Nadu,Tamil Nadu,Bedsheet,1,750,upi,Vel Couriers,No,No
+NH26033,2025-11-16,C1430,Tamil Nadu,Tamil Nadu,towel,2,160,UPI,SwiftShip,No,No
+NH26034,2025-11-16,C1189,Kerala,Other South,Saree,1,4440,UPI,Vel Couriers,No,No
+NH26035,2025-11-16,C1455,Tamil Nadu,Tamil Nadu,Saree,2,3760,COD,Vel Couriers,No,No
+NH26036,2025-11-16,C1529,Gujarat,Rest of India,Towel,5,300,UPI,SwiftShip,No,No
+NH26037,2025-11-16,C1152,Kerala,Other South,Bedsheet,3,1120,COD,SwiftShip,No,No
+NH26038,2025-11-16,C1368,Tamil Nadu,Tamil Nadu,Dhoti,3,710,UPI,Vel Couriers,Yes,No
+NH26039,2025-11-16,C1043,Tamil Nadu,Tamil Nadu,Saree,3,2990,Card,Vel Couriers,Yes,No
+NH26040,2025-11-17,C1346,Karnataka,Other South,BEDSHEET,3,610,COD,Vel Couriers,No,No
+NH26041,2025-11-17,C1486,Telangana,Other South,Saree,1,3250,UPI,SwiftShip,No,Yes
+NH26042,2025-11-17,C1060,Tamil Nadu,Tamil Nadu,Bedsheet,2,960,UPI,Vel Couriers,No,No
+NH26043,2025-11-17,C1159,Tamil Nadu,Tamil Nadu,Saree,1,2880,UPI,Vel Couriers,No,No
+NH26044,2025-11-17,C1129,Tamil Nadu,Tamil Nadu,Saree,1,4350,Card,SwiftShip,No,No
+NH26045,2025-11-17,C1183,Uttar Pradesh,Rest of India,Dhoti,1,710, UPI ,SwiftShip,Yes,No
+NH26046,2025-11-18,C1529,Gujarat,Rest of India,Towel,3,330,UPI,SwiftShip,Yes,No
+NH26047,2025-11-18,C1266,West Bengal,Rest of India,Dhoti,1,620,COD,SwiftShip,No,No
+NH26048,2025-11-18,C1112,Tamil Nadu,Tamil Nadu,DHOTI,1,870,UPI,Vel Couriers,No,No
+NH26049,2025-11-18,C1402,Tamil Nadu,Tamil Nadu,SAREE,1,2030,UPI,Vel Couriers,No,No
+NH26050,2025-11-18,C1536,Karnataka,Other South,Towel,4,270,upi,SwiftShip,No,No
+NH26051,2025-11-18,C1228,Telangana,Other South,Dhoti,1,730,UPI,Vel Couriers,Yes,Yes
+NH26052,2025-11-18,C1529,Gujarat,Rest of India,Saree,1,3490,UPI,SwiftShip,Yes,No
+NH26053,2025-11-18,C1096,Tamil Nadu,Tamil Nadu,Saree,1,2880,UPI,Vel Couriers,No,No
+NH26054,2025-11-19,C1239,Tamil Nadu,Tamil Nadu,Bedsheet,1,710,COD,Vel Couriers,No,No
+NH26055,2025-11-19,C1391,Tamil Nadu,Tamil Nadu,Saree,1,1820,UPI,Vel Couriers,Yes,No
+NH26056,2025-11-19,C1149,Karnataka,Other South,Dhoti,1,670,UPI,Vel Couriers,Yes,No
+NH26057,2025-11-19,C1178,Tamil Nadu,Tamil Nadu,Saree,1,4210,UPI,Vel Couriers,No,No
+NH26058,2025-11-19,C1200,Kerala,Other South,Saree,2,4460,UPI,Vel Couriers,Yes,No
+NH26059,2025-11-20,C1363,West Bengal,Rest of India,Saree,1,2100,UPI,Vel Couriers,No,No
+NH26060,2025-11-20,C1078,Tamil Nadu,Tamil Nadu,Saree,2,3910,COD,SwiftShip,No,No
+NH26061,2025-11-21,C1043,Tamil Nadu,Tamil Nadu,Saree,2,3200,COD,Vel Couriers,No,Yes
+NH26062,2025-11-21,C1089,Tamil Nadu,Tamil Nadu,Bedsheet,1,1360,UPI,Vel Couriers,No,Yes
+NH26063,21-11-2025,C1468,Karnataka,Other South,Dhoti,2,680,Card,Vel Couriers,No,No
+NH26064,2025-11-22,C1338,Tamil Nadu,Tamil Nadu,Bedsheet,1,800,UPI,SwiftShip,No,No
+NH26065,2025-11-22,C1328,Andhra Pradesh,Other South,Dhoti,1,580,COD,Vel Couriers,No,No
+NH26066,2025-11-22,C1038,Tamil Nadu,Tamil Nadu,Bedsheet,1,1300,UPI,Vel Couriers,No,No
+NH26067,2025-11-22,C1284,Telangana,Other South,Saree,1,2230,UPI,SwiftShip,No,No
+NH26068,2025-11-22,C1115,Tamil Nadu,Tamil Nadu,Saree,2,1280,UPI,Vel Couriers,No,No
+NH26069,2025-11-22,C1140,Tamil Nadu,Tamil Nadu, Dhoti ,1,890,UPI,SwiftShip,No,No
+NH26070,2025-11-22,C1343,Tamil Nadu,Tamil Nadu,Saree,1,1300,UPI,Vel Couriers,No,No
+NH26071,2025-11-23,C1175,Tamil Nadu,Tamil Nadu,Saree,1,3500,UPI,Vel Couriers,No,No
+NH26072,2025-11-23,C1185,Delhi,Rest of India,Towel,5,190,COD,SwiftShip,No,No
+NH26073,2025-11-23,C1099,West Bengal,Rest of India,Bedsheet,1,850,UPI,SwiftShip,Yes,No
+NH26074,2025-11-24,C1190,Tamil Nadu,Tamil Nadu,Saree,1,3500,UPI,Vel Couriers ,No,Yes
+NH26075,2025-11-24,C1469,Maharashtra,Rest of India,Dhoti,1,630,COD,SwiftShip,No,No
+NH26076,24-11-2025,C1035,Tamil Nadu,Tamil Nadu,Saree,1,3070,UPI,Vel Couriers,No,No
+NH26077,2025-11-24,C1209,Karnataka,Other South,Saree,2,3320,Card,SwiftShip,No,No
+NH26078,2025-11-24,C1476,Gujarat,Rest of India,Dhoti,2,680,COD,SwiftShip,No,No
+NH26079,2025-11-24,C1253,West Bengal,Rest of India,Saree,1,1530,COD,SwiftShip,NO,No
+NH26080,2025-11-24,C1213,Tamil Nadu,Tamil Nadu,Bedsheet,1,690,UPI,Vel Couriers,No,No
+NH26081,2025-11-24,C1414,Tamil Nadu,Tamil Nadu,Saree,1,3650,UPI,Vel Couriers,No,No
+NH26082,2025-11-24,C1132,Tamil Nadu,Tamil Nadu,dhoti,1,660,Card,Vel Couriers,Yes,No
+NH26083,2025-11-24,C1448,Tamil Nadu,Tamil Nadu,Saree,3,4040,UPI,Vel Couriers,No,No
+NH26084,2025-11-25,C1027,Kerala,Other South,Towel,4,270,COD,Vel Couriers,No,No
+NH26085,2025-11-25,C1266,West Bengal,Rest of India,Dhoti,1,520,UPI,SwiftShip,No,No
+NH26086,2025-11-25,C1222,Telangana,Other South,Saree,3,2710,COD,SwiftShip,No,No
+NH26087,2025-11-25,C1209,Karnataka,Other South,Dhoti,1,710,UPI,Vel Couriers,Yes,No
+NH26087,2025-11-25,C1209,Karnataka,Other South,Dhoti,1,710,UPI,Vel Couriers,Yes,No
+NH26088,2025-11-25,C1531,Maharashtra,Rest of India,Saree,2,1600,UPI,SwiftShip,No,No
+NH26089,2025-11-25,C1469,Maharashtra,Rest of India,Saree,1,4230,COD,Vel Couriers,No,No
+NH26090,2025-11-25,C1367,Maharashtra,Rest of India,Saree,1,2640,UPI,Vel Couriers,No,No
+NH26091,2025-11-26,C1355,Karnataka,Other South,Saree,1,2440,UPI,SwiftShip,No,No
+NH26092,2025-11-26,C1112,Tamil Nadu,Tamil Nadu,Saree,1,4200,UPI,SwiftShip,No,No
+NH26093,2025-11-26,C1535,Delhi,Rest of India,Towel,6,330,UPI,SwiftShip,No,No
+NH26094,2025-11-27,C1519,Tamil Nadu,Tamil Nadu,Dhoti,2,Rs 700,UPI,Vel Couriers,No,No
+NH26095,27-11-2025,C1089,Tamil Nadu,Tamil Nadu,Towel,6,190, UPI ,Vel Couriers,No,No
+NH26096,2025-11-27,C1250,Gujarat,Rest of India,Bedsheet,1,1180,Card,SwiftShip,Yes,No
+NH26097,2025-11-27,C1420,Tamil Nadu,Tamil Nadu,Dhoti,1,740,COD,SwiftShip,No,No
+NH26098,2025-11-27,C1043,Tamil Nadu,Tamil Nadu,Saree,1,3140,UPI,Vel Couriers,No,Yes
+NH26099,2025-11-28,C1391,Tamil Nadu,Tamil Nadu,Saree,3,2090,COD,SwiftShip,No,No
+NH26100,2025-11-29,C1103,Tamil Nadu,Tamil Nadu,Bedsheet,1,1210,UPI,Vel Couriers,No,No
+NH26101,2025-11-29,C1397,Uttar Pradesh,Rest of India,Bedsheet,2,740,COD,SwiftShip,No,No
+NH26102,2025-11-29,C1132,Tamil Nadu,Tamil Nadu,Bedsheet,3,1240,UPI,Vel Couriers,No,Yes
+NH26103,2025-11-29,C1532,Tamil Nadu,Tamil Nadu,Towel,5,210,UPI,Vel Couriers,No,Yes
+NH26104,2025-11-29,C1198,Tamil Nadu,Tamil Nadu,Saree,1,4480,UPI,SwiftShip,No,No
+NH26105,2025-11-29,C1336,Tamil Nadu,Tamil Nadu,Dhoti,1,840,COD,Vel Couriers,No,No
+NH26106,2025-11-29,C1340,Tamil Nadu,Tamil Nadu,Saree,1,1480,UPI,Vel Couriers,No,No
+NH26107,2025-11-30,C1290,Maharashtra,Rest of India,Saree,1,3590,UPI,SwiftShip,No,Yes
+NH26108,2025-11-30,C1279,Maharashtra,Rest of India,Bedsheet,1,610,COD,Vel Couriers,Yes,No
+NH26109,2025-11-30,C1100,Tamil Nadu,Tamil Nadu,Bedsheet,1,1290,UPI,Vel Couriers,No,No
+NH26110,2025-11-30,C1532,Tamil Nadu,Tamil Nadu,Saree,1,4150,Card,Vel Couriers,No,No
+NH26111,2025-12-01,C1344,Telangana,Other South,Saree,1,4450,UPI,Vel Couriers,No,No
+NH26112,2025-12-01,C1483,Tamil Nadu,Tamil Nadu,Saree,1,4220,COD,Vel Couriers,No,Yes
+NH26113,2025-12-02,C1036,Delhi,Rest of India,Towel,2,200,cod,SwiftShip,Yes,No
+NH26114,2025-12-02,C1027,Kerala,Other South,Towel,2,240,COD,Vel Couriers,No,No
+NH26115,2025-12-03,C1361,Delhi,Rest of India,Dhoti,2,530,Card,SwiftShip,No,No
+NH26116,2025-12-04,C1108,Delhi,Rest of India,Dhoti,2,630,UPI,Vel Couriers,Yes,No
+NH26117,2025-12-04,C1218,Tamil Nadu,Tamil Nadu,Towel,2,Rs 270,UPI,Vel Couriers,Yes,No
+NH26118,2025-12-04,C1402,Tamil Nadu,Tamil Nadu,Bedsheet,2,850,upi,Vel Couriers,No,No
+NH26119,2025-12-05,C1073,Gujarat,Rest of India,Saree,2,2510,UPI,SwiftShip,No,No
+NH26120,2025-12-05,C1190,Tamil Nadu,Tamil Nadu,Bedsheet,1,860,Card,Vel Couriers,No,No
+NH26121,2025-12-06,C1529,Gujarat,Rest of India,Bedsheet,1,980,UPI,SwiftShip,No,No
+NH26122,2025-12-06,C1180,Telangana,Other South,Saree,1,2910,Card,Vel Couriers,Yes,No
+NH26123,2025-12-06,C1236,Andhra Pradesh,Other South,Dhoti,1,860,COD,SwiftShip,No,No
+NH26124,2025-12-07,C1159,Tamil Nadu,Tamil Nadu,Saree,3,4030,UPI,Vel Couriers,No,No
+NH26125,2025-12-07,C1448,Tamil Nadu,Tamil Nadu,Dhoti,1,570,UPI,Vel Couriers,No,No
+NH26126,2025-12-07,C1232,Telangana,Other South,Dhoti,1,870,UPI,SwiftShip,No,No
+NH26127,2025-12-08,C1529,Gujarat,Rest of India,Bedsheet,1,790,Card,Vel Couriers ,No,No
+NH26128,2025-12-09,C1006,Karnataka,Other South,Saree,1,2260,UPI,Vel Couriers,Yes,No
+NH26129,2025-12-09,C1529,Gujarat,Rest of India,Saree,1,1570,UPI,Vel Couriers,Yes,No
+NH26130,2025-12-09,C1471,Tamil Nadu,Tamil Nadu,Bedsheet,2,700,UPI,Vel Couriers,No,No
+NH26131,2025-12-10,C1043,Tamil Nadu,Tamil Nadu,Dhoti,1,580,UPI,SwiftShip,No,No
+NH26132,2025-12-10,C1529,Gujarat,Rest of India,Saree,1,3510,COD,SwiftShip,No,No
+NH26133,2025-12-10,C1469,Maharashtra,Rest of India,Dhoti,1,660,COD,SwiftShip,No,No
+NH26134,2025-12-10,C1495,Tamil Nadu,Tamil Nadu,Dhoti,1,670,Card,SwiftShip,No,No
+NH26135,2025-12-11,C1211,Tamil Nadu,Tamil Nadu,Saree,2,Rs 4160,UPI,Vel Couriers,No,No
+NH26136,2025-12-11,C1468,Karnataka,Other South,Towel,2,200,COD,SwiftShip,No,No
+NH26137,2025-12-12,C1386,Tamil Nadu,Tamil Nadu,Bedsheet,1,940,COD,SwiftShip,No,No
+NH26138,2025-12-12,C1236,Andhra Pradesh,Other South,Saree,1,4380,UPI,Vel Couriers ,No,No
+NH26139,2025-12-13,C1156,Telangana,Other South,Bedsheet,1,1280,UPI,Vel Couriers,No,No
+NH26140,2025-12-13,C1043,Tamil Nadu,Tamil Nadu,Bedsheet,1,940,UPI,SwiftShip,No,No
+NH26141,2025-12-13,C1096,Tamil Nadu,Tamil Nadu,Towel,2,280,UPI,Vel Couriers,No,No
+NH26142,2025-12-13,C1204,West Bengal,Rest of India,Saree,2,2400,Card,SwiftShip,Yes,No
+NH26143,2025-12-14,C1102,Tamil Nadu,Tamil Nadu,Bedsheet,2,1350,COD,Vel Couriers,No,No
+NH26144,2025-12-14,C1493,Andhra Pradesh,Other South,Dhoti,1,460,UPI,SwiftShip,No,No
+NH26145,14-12-2025,C1447,Tamil Nadu,Tamil Nadu,Bedsheet,1,1180,UPI,Vel Couriers,No,No
+NH26146,2025-12-15,C1536,Karnataka,Other South,Towel,6,280,COD,Vel Couriers,No,No
+NH26147,2025-12-15,C1179,Maharashtra,Rest of India,Bedsheet,3,1330,UPI,SwiftShip,No,No
+NH26148,2025-12-15,C1515,Karnataka,Other South,Bedsheet,1,1170,UPI,Vel Couriers,No,No
+NH26149,2025-12-15,C1486,Telangana,Other South,Saree,1,3710,COD,Vel Couriers,Yes,No
+NH26150,2025-12-15,C1336,Tamil Nadu,Tamil Nadu,Bedsheet,1,690,COD,Vel Couriers,No,No
+NH26151,2025-12-15,C1033,Tamil Nadu,Tamil Nadu,Dhoti,1,580,UPI,Vel Couriers,No,No
+NH26152,2025-12-16,C1190,Tamil Nadu,Tamil Nadu,Saree,1,4260,Card,Vel Couriers,No,No
+NH26153,2025-12-16,C1156,Telangana,Other South,Saree,1,"Rs 3,510",UPI,Vel Couriers,No,No
+NH26154,2025-12-16,C1134,Gujarat,Rest of India,TOWEL,2,270,UPI,SwiftShip,Yes,Yes
+NH26155,2025-12-16,C1228,Telangana,Other South,Saree,1,4330,UPI,Vel Couriers,No,No
+NH26156,2025-12-17,C1212,Karnataka,Other South,Saree,1,1320,UPI,SwiftShip,No,Yes
+NH26157,2025-12-17,C1230,Tamil Nadu,Tamil Nadu,Towel,0,310,UPI,Vel Couriers,No,No
+NH26158,2025-12-17,C1184,Kerala,Other South,Bedsheet,2,1080,UPI,SwiftShip,No,No
+NH26159,2025-12-18,C1263,Telangana,Other South,Dhoti,2,490,UPI,Vel Couriers,No,No
+NH26160,2025-12-18,C1431,Gujarat,Rest of India,Dhoti,3,780,Card,Vel Couriers,No,No
+NH26161,2025-12-18,C1529,Gujarat,Rest of India,Saree,2,1920,UPI,SwiftShip,No,Yes
+NH26162,2025-12-18,C1495,Tamil Nadu,Tamil Nadu,Saree,1,4390,COD,Vel Couriers,No,No
+NH26163,2025-12-19,C1522,Tamil Nadu,Tamil Nadu,Bedsheet,3,770,UPI,Vel Couriers,No,No
+NH26164,2025-12-19,C1156,Telangana,Other South,Bedsheet,2,1000,COD,Vel Couriers,No,No
+NH26165,2025-12-19,C1479,Tamil Nadu,Tamil Nadu,Saree,1,1710,UPI,SwiftShip,No,No
+NH26166,2025-12-19,C1261,Kerala,Other South,Saree,2,4020,UPI,Vel Couriers,No,Yes
+NH26167,2025-12-20,C1075,Tamil Nadu,Tamil Nadu,Saree,1,3750,Card,Vel Couriers,Yes,No
+NH26168,2025-12-20,C1289,Telangana,Other South,Towel,2,180,UPI,SwiftShip,No,No
+NH26169,2025-12-20,C1483,Tamil Nadu,Tamil Nadu,Dhoti,1,490,UPI,Vel Couriers,No,Yes
+NH26170,2025-12-21,C1011,Karnataka,Other South,Saree,1,3170,COD,SwiftShip,Yes,No
+NH26171,2025-12-21,C1256,Tamil Nadu,Tamil Nadu,Saree,1,1620,COD,Vel Couriers,No,No
+NH26172,2025-12-21,C1331,Kerala,Other South,Towel,5,280,COD,SwiftShip,No,No
+NH26172,2025-12-21,C1331,Kerala,Other South,Towel,5,280,COD,SwiftShip,No,No
+NH26173,2025-12-22,C1310,Tamil Nadu,Tamil Nadu,Saree,1,3920,COD,Vel Couriers,No,No
+NH26174,2025-12-22,C1089,Tamil Nadu,Tamil Nadu,Saree,1,3330,Card,SwiftShip,No,No
+NH26175,2025-12-22,C1468,Karnataka,Other South,Saree,2,4440, UPI ,Vel Couriers,No,No
+NH26176,2025-12-22,C1297,Maharashtra,Rest of India,Dhoti,1,470,Card,SwiftShip,Yes,No
+NH26177,2025-12-22,C1529,Gujarat,Rest of India,Towel,3,230,UPI,SwiftShip,No,No
+NH26178,2025-12-22,C1062,Tamil Nadu,Tamil Nadu,BEDSHEET,1,630,UPI,Vel Couriers,No,No
+NH26179,2025-12-22,C1141,Tamil Nadu,Tamil Nadu,Bedsheet,2,Rs 1330,UPI,SwiftShip,No,No
+NH26180,2025-12-22,C1338,Tamil Nadu,Tamil Nadu,Dhoti,1,810,Card,Vel Couriers,Yes,No
+NH26181,2025-12-23,C1469,Maharashtra,Rest of India,Saree,3,2210,UPI,SwiftShip,No,No
+NH26182,2025-12-23,C1456,Tamil Nadu,Tamil Nadu,Saree,1,4130,UPI,Vel Couriers,No,Yes
+NH26183,2025-12-24,C1098,Delhi,Rest of India,Towel,3,180,COD,SwiftShip,No,No
+NH26184,2025-12-25,C1052,Delhi,Rest of India,Saree,1,4060, UPI ,SwiftShip,No,No
+NH26185,2025-12-25,C1096,Tamil Nadu,Tamil Nadu,Saree,2,3490,Card,Vel Couriers,No,No
+NH26186,2025-12-25,C1310,Tamil Nadu,Tamil Nadu,Towel,4,290,Card,Vel Couriers,No,No
+NH26187,2025-12-26,C1149,Karnataka,Other South,Dhoti,1,650,COD,Vel Couriers,No,No
+NH26188,2025-12-27,C1007,Tamil Nadu,Tamil Nadu,Saree,2,1740,UPI,Vel Couriers,No,No
+NH26189,2025-12-27,C1468,Karnataka,Other South,Saree,1,1370,COD,SwiftShip,No,No
+NH26190,2025-12-27,C1266,West Bengal,Rest of India,Bedsheet,1,890,UPI,SwiftShip,No,No
+NH26191,2025-12-27,C1031,Maharashtra,Rest of India,Towel,6,300,UPI,SwiftShip,No,No
+NH26192,2025-12-27,C1230,Tamil Nadu,Tamil Nadu,Dhoti,1,890,Card,Vel Couriers,No,No
+NH26193,2025-12-27,C1076,Tamil Nadu,Tamil Nadu,Bedsheet,1,990,UPI,Vel Couriers,No,No
+NH26194,2025-12-28,C1469,Maharashtra,Rest of India,Saree,1,1350,Card,SwiftShip,no,No
+NH26195,2025-12-28,C1141,Tamil Nadu,Tamil Nadu,Towel,2,190,COD,Vel Couriers,No,No
+NH26196,2025-12-29,C1414,Tamil Nadu,Tamil Nadu,Saree,1,1390,COD,Vel Couriers,No,No
+NH26197,2025-12-30,C1428,Karnataka,Other South,Dhoti,2,500,UPI,Vel Couriers,No,No
+NH26198,2025-12-30,C1188,Karnataka,Other South,Bedsheet,1,760,UPI,SwiftShip,No,No
+NH26199,2025-12-30,C1391,Tamil Nadu,Tamil Nadu,Saree,3,4080,COD,Vel Couriers,No,No
+NH26200,2025-12-31,C1295,Telangana,Other South,Towel,4,330,UPI,SwiftShip,Yes,No
