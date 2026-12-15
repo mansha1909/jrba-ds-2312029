@@ -48,3 +48,8 @@ def test_two_sided_p_positive_negative_and_zero():
     assert stats_utils.two_sided_p(1.96) == 0.05
     assert stats_utils.two_sided_p(-2.896) == 0.0038
     assert stats_utils.two_sided_p(0) == 1.0
+
+
+def test_bonferroni_multiplies_and_caps():
+    assert stats_utils.bonferroni([0.0001, 0.1343, 0.0384]) == [0.0003, 0.4029, 0.1152]
+    assert stats_utils.bonferroni([0.02, 0.5]) == [0.04, 1.0]
